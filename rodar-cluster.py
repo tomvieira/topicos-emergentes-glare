@@ -35,7 +35,7 @@ import numpy as np
 os.environ["TOKENIZERS_PARALLELISM"] = "false"
 
 # ------------------------- DADOS -------------------------
-DATASET = "PanTEon_Holdouts/Holdout_Arthropoda"
+DATASET = "PanTEon_cluster80"
 # ajuste para sua estrutura
 DATA_ROOT = "./Data"
 TRAIN_DIR = os.path.join(DATA_ROOT, DATASET, "Train")
@@ -58,7 +58,7 @@ CFG = dict(
     hidden_dim=512,
     head_dropout=0.22320323256729352,
     batch_size=8,
-    max_epochs=100,
+    max_epochs=10,
     patience=8,
     lambda_sf=1.0,
     backbone_lr=2.53032090218936e-05,
