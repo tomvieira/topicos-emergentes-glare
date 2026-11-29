@@ -1,0 +1,9 @@
+{
+  "f1_weighted": 0.9637599461979058,
+  "f1_macro": 0.9241628184768614,
+  "accuracy": 0.9639803844985462,
+  "n_test": 23043,
+  "n_test_windows": 42160,
+  "base_model": "InstaDeepAI/NTv3_650M_pre",
+  "checkpoint": "/mnt/GIGANTE/doutorado-topicos-emergentes/outputs_glare_panteon/best.pt"
+}

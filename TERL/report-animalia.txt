@@ -1,0 +1,1560 @@
+truncated_normal/TruncatedNormal: (TruncatedNormal): /job:localhost/replica:0/task:0/device:GPU:0
+truncated_normal/mul: (Mul): /job:localhost/replica:0/task:0/device:GPU:0
+truncated_normal: (AddV2): /job:localhost/replica:0/task:0/device:GPU:0
+Variable/IsInitialized/VarIsInitializedOp: (VarIsInitializedOp): /job:localhost/replica:0/task:0/device:GPU:0
+Variable/Assign: (AssignVariableOp): /job:localhost/replica:0/task:0/device:GPU:0
+Variable/Read/ReadVariableOp: (ReadVariableOp): /job:localhost/replica:0/task:0/device:GPU:0
+truncated_normal_1/TruncatedNormal: (TruncatedNormal): /job:localhost/replica:0/task:0/device:GPU:0
+truncated_normal_1/mul: (Mul): /job:localhost/replica:0/task:0/device:GPU:0
+truncated_normal_1: (AddV2): /job:localhost/replica:0/task:0/device:GPU:0
+Variable_1/IsInitialized/VarIsInitializedOp: (VarIsInitializedOp): /job:localhost/replica:0/task:0/device:GPU:0
+Variable_1/Assign: (AssignVariableOp): /job:localhost/replica:0/task:0/device:GPU:0
+Variable_1/Read/ReadVariableOp: (ReadVariableOp): /job:localhost/replica:0/task:0/device:GPU:0
+truncated_normal_2/TruncatedNormal: (TruncatedNormal): /job:localhost/replica:0/task:0/device:GPU:0
+truncated_normal_2/mul: (Mul): /job:localhost/replica:0/task:0/device:GPU:0
+truncated_normal_2: (AddV2): /job:localhost/replica:0/task:0/device:GPU:0
+Variable_2/IsInitialized/VarIsInitializedOp: (VarIsInitializedOp): /job:localhost/replica:0/task:0/device:GPU:0
+Variable_2/Assign: (AssignVariableOp): /job:localhost/replica:0/task:0/device:GPU:0
+Variable_2/Read/ReadVariableOp: (ReadVariableOp): /job:localhost/replica:0/task:0/device:GPU:0
+truncated_normal_3/TruncatedNormal: (TruncatedNormal): /job:localhost/replica:0/task:0/device:GPU:0
+truncated_normal_3/mul: (Mul): /job:localhost/replica:0/task:0/device:GPU:0
+truncated_normal_3: (AddV2): /job:localhost/replica:0/task:0/device:GPU:0
+Variable_3/IsInitialized/VarIsInitializedOp: (VarIsInitializedOp): /job:localhost/replica:0/task:0/device:GPU:0
+Variable_3/Assign: (AssignVariableOp): /job:localhost/replica:0/task:0/device:GPU:0
+Variable_3/Read/ReadVariableOp: (ReadVariableOp): /job:localhost/replica:0/task:0/device:GPU:0
+truncated_normal_4/TruncatedNormal: (TruncatedNormal): /job:localhost/replica:0/task:0/device:GPU:0
+truncated_normal_4/mul: (Mul): /job:localhost/replica:0/task:0/device:GPU:0
+truncated_normal_4: (AddV2): /job:localhost/replica:0/task:0/device:GPU:0
+Variable_4/IsInitialized/VarIsInitializedOp: (VarIsInitializedOp): /job:localhost/replica:0/task:0/device:GPU:0
+Variable_4/Assign: (AssignVariableOp): /job:localhost/replica:0/task:0/device:GPU:0
+Variable_4/Read/ReadVariableOp: (ReadVariableOp): /job:localhost/replica:0/task:0/device:GPU:0
+truncated_normal_5/TruncatedNormal: (TruncatedNormal): /job:localhost/replica:0/task:0/device:GPU:0
+truncated_normal_5/mul: (Mul): /job:localhost/replica:0/task:0/device:GPU:0
+truncated_normal_5: (AddV2): /job:localhost/replica:0/task:0/device:GPU:0
+Variable_5/IsInitialized/VarIsInitializedOp: (VarIsInitializedOp): /job:localhost/replica:0/task:0/device:GPU:0
+Variable_5/Assign: (AssignVariableOp): /job:localhost/replica:0/task:0/device:GPU:0
+Variable_5/Read/ReadVariableOp: (ReadVariableOp): /job:localhost/replica:0/task:0/device:GPU:0
+truncated_normal_6/TruncatedNormal: (TruncatedNormal): /job:localhost/replica:0/task:0/device:GPU:0
+truncated_normal_6/mul: (Mul): /job:localhost/replica:0/task:0/device:GPU:0
+truncated_normal_6: (AddV2): /job:localhost/replica:0/task:0/device:GPU:0
+Variable_6/IsInitialized/VarIsInitializedOp: (VarIsInitializedOp): /job:localhost/replica:0/task:0/device:GPU:0
+Variable_6/Assign: (AssignVariableOp): /job:localhost/replica:0/task:0/device:GPU:0
+Variable_6/Read/ReadVariableOp: (ReadVariableOp): /job:localhost/replica:0/task:0/device:GPU:0
+truncated_normal_7/TruncatedNormal: (TruncatedNormal): /job:localhost/replica:0/task:0/device:GPU:0
+truncated_normal_7/mul: (Mul): /job:localhost/replica:0/task:0/device:GPU:0
+truncated_normal_7: (AddV2): /job:localhost/replica:0/task:0/device:GPU:0
+Variable_7/IsInitialized/VarIsInitializedOp: (VarIsInitializedOp): /job:localhost/replica:0/task:0/device:GPU:0
+Variable_7/Assign: (AssignVariableOp): /job:localhost/replica:0/task:0/device:GPU:0
+Variable_7/Read/ReadVariableOp: (ReadVariableOp): /job:localhost/replica:0/task:0/device:GPU:0
+truncated_normal_8/TruncatedNormal: (TruncatedNormal): /job:localhost/replica:0/task:0/device:GPU:0
+truncated_normal_8/mul: (Mul): /job:localhost/replica:0/task:0/device:GPU:0
+truncated_normal_8: (AddV2): /job:localhost/replica:0/task:0/device:GPU:0
+Variable_8/IsInitialized/VarIsInitializedOp: (VarIsInitializedOp): /job:localhost/replica:0/task:0/device:GPU:0
+Variable_8/Assign: (AssignVariableOp): /job:localhost/replica:0/task:0/device:GPU:0
+Variable_8/Read/ReadVariableOp: (ReadVariableOp): /job:localhost/replica:0/task:0/device:GPU:0
+truncated_normal_9/TruncatedNormal: (TruncatedNormal): /job:localhost/replica:0/task:0/device:GPU:0
+truncated_normal_9/mul: (Mul): /job:localhost/replica:0/task:0/device:GPU:0
+truncated_normal_9: (AddV2): /job:localhost/replica:0/task:0/device:GPU:0
+Variable_9/IsInitialized/VarIsInitializedOp: (VarIsInitializedOp): /job:localhost/replica:0/task:0/device:GPU:0
+Variable_9/Assign: (AssignVariableOp): /job:localhost/replica:0/task:0/device:GPU:0
+Variable_9/Read/ReadVariableOp: (ReadVariableOp): /job:localhost/replica:0/task:0/device:GPU:0
+truncated_normal_10/TruncatedNormal: (TruncatedNormal): /job:localhost/replica:0/task:0/device:GPU:0
+truncated_normal_10/mul: (Mul): /job:localhost/replica:0/task:0/device:GPU:0
+truncated_normal_10: (AddV2): /job:localhost/replica:0/task:0/device:GPU:0
+Variable_10/IsInitialized/VarIsInitializedOp: (VarIsInitializedOp): /job:localhost/replica:0/task:0/device:GPU:0
+Variable_10/Assign: (AssignVariableOp): /job:localhost/replica:0/task:0/device:GPU:0
+Variable_10/Read/ReadVariableOp: (ReadVariableOp): /job:localhost/replica:0/task:0/device:GPU:0
+truncated_normal_11/TruncatedNormal: (TruncatedNormal): /job:localhost/replica:0/task:0/device:GPU:0
+truncated_normal_11/mul: (Mul): /job:localhost/replica:0/task:0/device:GPU:0
+truncated_normal_11: (AddV2): /job:localhost/replica:0/task:0/device:GPU:0
+Variable_11/IsInitialized/VarIsInitializedOp: (VarIsInitializedOp): /job:localhost/replica:0/task:0/device:GPU:0
+Variable_11/Assign: (AssignVariableOp): /job:localhost/replica:0/task:0/device:GPU:0
+Variable_11/Read/ReadVariableOp: (ReadVariableOp): /job:localhost/replica:0/task:0/device:GPU:0
+Conv2D/ReadVariableOp: (ReadVariableOp): /job:localhost/replica:0/task:0/device:GPU:0
+Conv2D: (Conv2D): /job:localhost/replica:0/task:0/device:GPU:0
+BiasAdd/ReadVariableOp: (ReadVariableOp): /job:localhost/replica:0/task:0/device:GPU:0
+BiasAdd: (BiasAdd): /job:localhost/replica:0/task:0/device:GPU:0
+Relu: (Relu): /job:localhost/replica:0/task:0/device:GPU:0
+AvgPool2D: (AvgPool): /job:localhost/replica:0/task:0/device:GPU:0
+Conv2D_1/ReadVariableOp: (ReadVariableOp): /job:localhost/replica:0/task:0/device:GPU:0
+Conv2D_1: (Conv2D): /job:localhost/replica:0/task:0/device:GPU:0
+BiasAdd_1/ReadVariableOp: (ReadVariableOp): /job:localhost/replica:0/task:0/device:GPU:0
+BiasAdd_1: (BiasAdd): /job:localhost/replica:0/task:0/device:GPU:0
+Relu_1: (Relu): /job:localhost/replica:0/task:0/device:GPU:0
+AvgPool2D_1: (AvgPool): /job:localhost/replica:0/task:0/device:GPU:0
+Conv2D_2/ReadVariableOp: (ReadVariableOp): /job:localhost/replica:0/task:0/device:GPU:0
+Conv2D_2: (Conv2D): /job:localhost/replica:0/task:0/device:GPU:0
+BiasAdd_2/ReadVariableOp: (ReadVariableOp): /job:localhost/replica:0/task:0/device:GPU:0
+BiasAdd_2: (BiasAdd): /job:localhost/replica:0/task:0/device:GPU:0
+Relu_2: (Relu): /job:localhost/replica:0/task:0/device:GPU:0
+AvgPool2D_2: (AvgPool): /job:localhost/replica:0/task:0/device:GPU:0
+Reshape: (Reshape): /job:localhost/replica:0/task:0/device:GPU:0
+MatMul/ReadVariableOp: (ReadVariableOp): /job:localhost/replica:0/task:0/device:GPU:0
+MatMul: (MatMul): /job:localhost/replica:0/task:0/device:GPU:0
+add/ReadVariableOp: (ReadVariableOp): /job:localhost/replica:0/task:0/device:GPU:0
+add: (AddV2): /job:localhost/replica:0/task:0/device:GPU:0
+Relu_3: (Relu): /job:localhost/replica:0/task:0/device:GPU:0
+dropout/Mul: (Mul): /job:localhost/replica:0/task:0/device:GPU:0
+dropout/Shape: (Shape): /job:localhost/replica:0/task:0/device:GPU:0
+dropout/random_uniform/RandomUniform: (RandomUniform): /job:localhost/replica:0/task:0/device:GPU:0
+dropout/GreaterEqual: (GreaterEqual): /job:localhost/replica:0/task:0/device:GPU:0
+dropout/SelectV2: (SelectV2): /job:localhost/replica:0/task:0/device:GPU:0
+MatMul_1/ReadVariableOp: (ReadVariableOp): /job:localhost/replica:0/task:0/device:GPU:0
+MatMul_1: (MatMul): /job:localhost/replica:0/task:0/device:GPU:0
+add_1/ReadVariableOp: (ReadVariableOp): /job:localhost/replica:0/task:0/device:GPU:0
+add_1: (AddV2): /job:localhost/replica:0/task:0/device:GPU:0
+Relu_4: (Relu): /job:localhost/replica:0/task:0/device:GPU:0
+dropout_1/Mul: (Mul): /job:localhost/replica:0/task:0/device:GPU:0
+dropout_1/Shape: (Shape): /job:localhost/replica:0/task:0/device:GPU:0
+dropout_1/random_uniform/RandomUniform: (RandomUniform): /job:localhost/replica:0/task:0/device:GPU:0
+dropout_1/GreaterEqual: (GreaterEqual): /job:localhost/replica:0/task:0/device:GPU:0
+dropout_1/SelectV2: (SelectV2): /job:localhost/replica:0/task:0/device:GPU:0
+MatMul_2/ReadVariableOp: (ReadVariableOp): /job:localhost/replica:0/task:0/device:GPU:0
+MatMul_2: (MatMul): /job:localhost/replica:0/task:0/device:GPU:0
+outputs/ReadVariableOp: (ReadVariableOp): /job:localhost/replica:0/task:0/device:GPU:0
+outputs: (BiasAdd): /job:localhost/replica:0/task:0/device:GPU:0
+scores: (Softmax): /job:localhost/replica:0/task:0/device:GPU:0
+prediction: (ArgMax): /job:localhost/replica:0/task:0/device:GPU:0
+L2Loss/ReadVariableOp: (ReadVariableOp): /job:localhost/replica:0/task:0/device:GPU:0
+L2Loss: (L2Loss): /job:localhost/replica:0/task:0/device:GPU:0
+add_2: (AddV2): /job:localhost/replica:0/task:0/device:GPU:0
+L2Loss_1/ReadVariableOp: (ReadVariableOp): /job:localhost/replica:0/task:0/device:GPU:0
+L2Loss_1: (L2Loss): /job:localhost/replica:0/task:0/device:GPU:0
+add_3: (AddV2): /job:localhost/replica:0/task:0/device:GPU:0
+L2Loss_2/ReadVariableOp: (ReadVariableOp): /job:localhost/replica:0/task:0/device:GPU:0
+L2Loss_2: (L2Loss): /job:localhost/replica:0/task:0/device:GPU:0
+add_4: (AddV2): /job:localhost/replica:0/task:0/device:GPU:0
+L2Loss_3/ReadVariableOp: (ReadVariableOp): /job:localhost/replica:0/task:0/device:GPU:0
+L2Loss_3: (L2Loss): /job:localhost/replica:0/task:0/device:GPU:0
+add_5: (AddV2): /job:localhost/replica:0/task:0/device:GPU:0
+L2Loss_4/ReadVariableOp: (ReadVariableOp): /job:localhost/replica:0/task:0/device:GPU:0
+L2Loss_4: (L2Loss): /job:localhost/replica:0/task:0/device:GPU:0
+add_6: (AddV2): /job:localhost/replica:0/task:0/device:GPU:0
+L2Loss_5/ReadVariableOp: (ReadVariableOp): /job:localhost/replica:0/task:0/device:GPU:0
+L2Loss_5: (L2Loss): /job:localhost/replica:0/task:0/device:GPU:0
+add_7: (AddV2): /job:localhost/replica:0/task:0/device:GPU:0
+L2Loss_6/ReadVariableOp: (ReadVariableOp): /job:localhost/replica:0/task:0/device:GPU:0
+L2Loss_6: (L2Loss): /job:localhost/replica:0/task:0/device:GPU:0
+add_8: (AddV2): /job:localhost/replica:0/task:0/device:GPU:0
+L2Loss_7/ReadVariableOp: (ReadVariableOp): /job:localhost/replica:0/task:0/device:GPU:0
+L2Loss_7: (L2Loss): /job:localhost/replica:0/task:0/device:GPU:0
+add_9: (AddV2): /job:localhost/replica:0/task:0/device:GPU:0
+L2Loss_8/ReadVariableOp: (ReadVariableOp): /job:localhost/replica:0/task:0/device:GPU:0
+L2Loss_8: (L2Loss): /job:localhost/replica:0/task:0/device:GPU:0
+add_10: (AddV2): /job:localhost/replica:0/task:0/device:GPU:0
+L2Loss_9/ReadVariableOp: (ReadVariableOp): /job:localhost/replica:0/task:0/device:GPU:0
+L2Loss_9: (L2Loss): /job:localhost/replica:0/task:0/device:GPU:0
+add_11: (AddV2): /job:localhost/replica:0/task:0/device:GPU:0
+L2Loss_10/ReadVariableOp: (ReadVariableOp): /job:localhost/replica:0/task:0/device:GPU:0
+L2Loss_10: (L2Loss): /job:localhost/replica:0/task:0/device:GPU:0
+add_12: (AddV2): /job:localhost/replica:0/task:0/device:GPU:0
+L2Loss_11/ReadVariableOp: (ReadVariableOp): /job:localhost/replica:0/task:0/device:GPU:0
+L2Loss_11: (L2Loss): /job:localhost/replica:0/task:0/device:GPU:0
+add_13: (AddV2): /job:localhost/replica:0/task:0/device:GPU:0
+softmax_cross_entropy_with_logits/Shape: (Shape): /job:localhost/replica:0/task:0/device:GPU:0
+softmax_cross_entropy_with_logits/Shape_1: (Shape): /job:localhost/replica:0/task:0/device:GPU:0
+softmax_cross_entropy_with_logits/Sub: (Sub): /job:localhost/replica:0/task:0/device:GPU:0
+softmax_cross_entropy_with_logits/Slice/begin: (Pack): /job:localhost/replica:0/task:0/device:GPU:0
+softmax_cross_entropy_with_logits/Slice: (Slice): /job:localhost/replica:0/task:0/device:GPU:0
+softmax_cross_entropy_with_logits/concat: (ConcatV2): /job:localhost/replica:0/task:0/device:GPU:0
+softmax_cross_entropy_with_logits/Reshape: (Reshape): /job:localhost/replica:0/task:0/device:GPU:0
+softmax_cross_entropy_with_logits/Shape_2: (Shape): /job:localhost/replica:0/task:0/device:GPU:0
+softmax_cross_entropy_with_logits/Sub_1: (Sub): /job:localhost/replica:0/task:0/device:GPU:0
+softmax_cross_entropy_with_logits/Slice_1/begin: (Pack): /job:localhost/replica:0/task:0/device:GPU:0
+softmax_cross_entropy_with_logits/Slice_1: (Slice): /job:localhost/replica:0/task:0/device:GPU:0
+softmax_cross_entropy_with_logits/concat_1: (ConcatV2): /job:localhost/replica:0/task:0/device:GPU:0
+softmax_cross_entropy_with_logits/Reshape_1: (Reshape): /job:localhost/replica:0/task:0/device:GPU:0
+softmax_cross_entropy_with_logits: (SoftmaxCrossEntropyWithLogits): /job:localhost/replica:0/task:0/device:GPU:0
+softmax_cross_entropy_with_logits/Sub_2: (Sub): /job:localhost/replica:0/task:0/device:GPU:0
+softmax_cross_entropy_with_logits/Slice_2/size: (Pack): /job:localhost/replica:0/task:0/device:GPU:0
+softmax_cross_entropy_with_logits/Slice_2: (Slice): /job:localhost/replica:0/task:0/device:GPU:0
+softmax_cross_entropy_with_logits/Reshape_2: (Reshape): /job:localhost/replica:0/task:0/device:GPU:0
+Mean: (Mean): /job:localhost/replica:0/task:0/device:GPU:0
+mul: (Mul): /job:localhost/replica:0/task:0/device:GPU:0
+add_14: (AddV2): /job:localhost/replica:0/task:0/device:GPU:0
+ArgMax: (ArgMax): /job:localhost/replica:0/task:0/device:GPU:0
+Equal: (Equal): /job:localhost/replica:0/task:0/device:GPU:0
+Cast: (Cast): /job:localhost/replica:0/task:0/device:GPU:0
+accuracy: (Mean): /job:localhost/replica:0/task:0/device:GPU:0
+global_step/IsInitialized/VarIsInitializedOp: (VarIsInitializedOp): /job:localhost/replica:0/task:0/device:CPU:0
+global_step/Assign: (AssignVariableOp): /job:localhost/replica:0/task:0/device:CPU:0
+global_step/Read/ReadVariableOp: (ReadVariableOp): /job:localhost/replica:0/task:0/device:CPU:0
+gradients/grad_ys_0: (Fill): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/add_14_grad/tuple/group_deps: (NoOp): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/add_14_grad/tuple/control_dependency: (Identity): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/add_14_grad/tuple/control_dependency_1: (Identity): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/Mean_grad/Reshape: (Reshape): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/Mean_grad/Shape: (Shape): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/Mean_grad/Tile: (Tile): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/Mean_grad/Shape_1: (Shape): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/Mean_grad/add: (AddV2): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/Mean_grad/mod: (FloorMod): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/Mean_grad/GatherV2: (GatherV2): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/Mean_grad/Prod: (Prod): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/Mean_grad/Cast: (Cast): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/Mean_grad/truediv: (RealDiv): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/mul_grad/Mul: (Mul): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/mul_grad/Mul_1: (Mul): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/mul_grad/tuple/group_deps: (NoOp): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/mul_grad/tuple/control_dependency: (Identity): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/mul_grad/tuple/control_dependency_1: (Identity): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/softmax_cross_entropy_with_logits/Reshape_2_grad/Reshape: (Reshape): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/add_13_grad/tuple/group_deps: (NoOp): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/add_13_grad/tuple/control_dependency: (Identity): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/add_13_grad/tuple/control_dependency_1: (Identity): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/zeros_like: (ZerosLike): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/softmax_cross_entropy_with_logits_grad/ExpandDims: (ExpandDims): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/softmax_cross_entropy_with_logits_grad/mul: (Mul): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/softmax_cross_entropy_with_logits_grad/LogSoftmax: (LogSoftmax): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/softmax_cross_entropy_with_logits_grad/Neg: (Neg): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/softmax_cross_entropy_with_logits_grad/ExpandDims_1: (ExpandDims): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/softmax_cross_entropy_with_logits_grad/mul_1: (Mul): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/softmax_cross_entropy_with_logits_grad/tuple/group_deps: (NoOp): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/softmax_cross_entropy_with_logits_grad/tuple/control_dependency: (Identity): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/softmax_cross_entropy_with_logits_grad/tuple/control_dependency_1: (Identity): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/add_12_grad/tuple/group_deps: (NoOp): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/add_12_grad/tuple/control_dependency: (Identity): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/add_12_grad/tuple/control_dependency_1: (Identity): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/L2Loss_11_grad/mul: (Mul): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/softmax_cross_entropy_with_logits/Reshape_grad/Reshape: (Reshape): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/add_11_grad/tuple/group_deps: (NoOp): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/add_11_grad/tuple/control_dependency: (Identity): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/add_11_grad/tuple/control_dependency_1: (Identity): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/L2Loss_10_grad/mul: (Mul): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/outputs_grad/BiasAddGrad: (BiasAddGrad): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/outputs_grad/tuple/group_deps: (NoOp): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/outputs_grad/tuple/control_dependency: (Identity): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/outputs_grad/tuple/control_dependency_1: (Identity): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/add_10_grad/tuple/group_deps: (NoOp): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/add_10_grad/tuple/control_dependency: (Identity): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/add_10_grad/tuple/control_dependency_1: (Identity): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/L2Loss_9_grad/mul: (Mul): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/MatMul_2_grad/MatMul: (MatMul): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/MatMul_2_grad/MatMul_1: (MatMul): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/MatMul_2_grad/tuple/group_deps: (NoOp): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/MatMul_2_grad/tuple/control_dependency: (Identity): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/MatMul_2_grad/tuple/control_dependency_1: (Identity): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/add_9_grad/tuple/group_deps: (NoOp): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/add_9_grad/tuple/control_dependency: (Identity): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/add_9_grad/tuple/control_dependency_1: (Identity): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/L2Loss_8_grad/mul: (Mul): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/dropout_1/SelectV2_grad/SelectV2: (SelectV2): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/dropout_1/SelectV2_grad/SelectV2_1: (SelectV2): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/dropout_1/SelectV2_grad/Shape: (Shape): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/dropout_1/SelectV2_grad/Shape_1: (Shape): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/dropout_1/SelectV2_grad/BroadcastGradientArgs: (BroadcastGradientArgs): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/dropout_1/SelectV2_grad/Sum: (Sum): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/dropout_1/SelectV2_grad/Reshape: (Reshape): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/dropout_1/SelectV2_grad/Shape_3: (Shape): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/dropout_1/SelectV2_grad/Sum_1: (Sum): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/dropout_1/SelectV2_grad/Reshape_1: (Reshape): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/dropout_1/SelectV2_grad/tuple/group_deps: (NoOp): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/dropout_1/SelectV2_grad/tuple/control_dependency: (Identity): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/dropout_1/SelectV2_grad/tuple/control_dependency_1: (Identity): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/add_8_grad/tuple/group_deps: (NoOp): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/add_8_grad/tuple/control_dependency: (Identity): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/add_8_grad/tuple/control_dependency_1: (Identity): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/L2Loss_7_grad/mul: (Mul): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/dropout_1/Mul_grad/Mul: (Mul): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/dropout_1/Mul_grad/Mul_1: (Mul): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/dropout_1/Mul_grad/Shape: (Shape): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/dropout_1/Mul_grad/Sum: (Sum): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/dropout_1/Mul_grad/Reshape: (Reshape): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/dropout_1/Mul_grad/tuple/group_deps: (NoOp): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/dropout_1/Mul_grad/tuple/control_dependency: (Identity): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/dropout_1/Mul_grad/tuple/control_dependency_1: (Identity): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/AddN: (AddN): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/add_7_grad/tuple/group_deps: (NoOp): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/add_7_grad/tuple/control_dependency: (Identity): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/add_7_grad/tuple/control_dependency_1: (Identity): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/L2Loss_6_grad/mul: (Mul): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/Relu_4_grad/ReluGrad: (ReluGrad): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/add_6_grad/tuple/group_deps: (NoOp): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/add_6_grad/tuple/control_dependency: (Identity): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/add_6_grad/tuple/control_dependency_1: (Identity): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/L2Loss_5_grad/mul: (Mul): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/add_1_grad/Shape: (Shape): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/add_1_grad/Sum: (Sum): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/add_1_grad/Reshape: (Reshape): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/add_1_grad/tuple/group_deps: (NoOp): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/add_1_grad/tuple/control_dependency: (Identity): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/add_1_grad/tuple/control_dependency_1: (Identity): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/add_5_grad/tuple/group_deps: (NoOp): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/add_5_grad/tuple/control_dependency: (Identity): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/add_5_grad/tuple/control_dependency_1: (Identity): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/L2Loss_4_grad/mul: (Mul): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/MatMul_1_grad/MatMul: (MatMul): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/MatMul_1_grad/MatMul_1: (MatMul): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/MatMul_1_grad/tuple/group_deps: (NoOp): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/MatMul_1_grad/tuple/control_dependency: (Identity): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/MatMul_1_grad/tuple/control_dependency_1: (Identity): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/add_4_grad/tuple/group_deps: (NoOp): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/add_4_grad/tuple/control_dependency: (Identity): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/add_4_grad/tuple/control_dependency_1: (Identity): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/L2Loss_3_grad/mul: (Mul): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/AddN_1: (AddN): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/dropout/SelectV2_grad/SelectV2: (SelectV2): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/dropout/SelectV2_grad/SelectV2_1: (SelectV2): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/dropout/SelectV2_grad/Shape: (Shape): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/dropout/SelectV2_grad/Shape_1: (Shape): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/dropout/SelectV2_grad/BroadcastGradientArgs: (BroadcastGradientArgs): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/dropout/SelectV2_grad/Sum: (Sum): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/dropout/SelectV2_grad/Reshape: (Reshape): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/dropout/SelectV2_grad/Shape_3: (Shape): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/dropout/SelectV2_grad/Sum_1: (Sum): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/dropout/SelectV2_grad/Reshape_1: (Reshape): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/dropout/SelectV2_grad/tuple/group_deps: (NoOp): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/dropout/SelectV2_grad/tuple/control_dependency: (Identity): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/dropout/SelectV2_grad/tuple/control_dependency_1: (Identity): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/add_3_grad/tuple/group_deps: (NoOp): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/add_3_grad/tuple/control_dependency: (Identity): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/add_3_grad/tuple/control_dependency_1: (Identity): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/L2Loss_2_grad/mul: (Mul): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/AddN_2: (AddN): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/dropout/Mul_grad/Mul: (Mul): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/dropout/Mul_grad/Mul_1: (Mul): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/dropout/Mul_grad/Shape: (Shape): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/dropout/Mul_grad/Sum: (Sum): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/dropout/Mul_grad/Reshape: (Reshape): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/dropout/Mul_grad/tuple/group_deps: (NoOp): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/dropout/Mul_grad/tuple/control_dependency: (Identity): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/dropout/Mul_grad/tuple/control_dependency_1: (Identity): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/AddN_3: (AddN): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/add_2_grad/tuple/group_deps: (NoOp): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/add_2_grad/tuple/control_dependency: (Identity): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/add_2_grad/tuple/control_dependency_1: (Identity): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/L2Loss_1_grad/mul: (Mul): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/Relu_3_grad/ReluGrad: (ReluGrad): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/L2Loss_grad/mul: (Mul): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/add_grad/Shape: (Shape): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/add_grad/Sum: (Sum): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/add_grad/Reshape: (Reshape): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/add_grad/tuple/group_deps: (NoOp): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/add_grad/tuple/control_dependency: (Identity): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/add_grad/tuple/control_dependency_1: (Identity): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/MatMul_grad/MatMul: (MatMul): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/MatMul_grad/MatMul_1: (MatMul): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/MatMul_grad/tuple/group_deps: (NoOp): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/MatMul_grad/tuple/control_dependency: (Identity): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/MatMul_grad/tuple/control_dependency_1: (Identity): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/Reshape_grad/Reshape: (Reshape): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/AddN_4: (AddN): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/AvgPool2D_2_grad/Shape: (Shape): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/AvgPool2D_2_grad/AvgPoolGrad: (AvgPoolGrad): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/AddN_5: (AddN): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/Relu_2_grad/ReluGrad: (ReluGrad): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/BiasAdd_2_grad/BiasAddGrad: (BiasAddGrad): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/BiasAdd_2_grad/tuple/group_deps: (NoOp): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/BiasAdd_2_grad/tuple/control_dependency: (Identity): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/BiasAdd_2_grad/tuple/control_dependency_1: (Identity): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/Conv2D_2_grad/ShapeN: (ShapeN): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/Conv2D_2_grad/Conv2DBackpropInput: (Conv2DBackpropInput): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/Conv2D_2_grad/Conv2DBackpropFilter: (Conv2DBackpropFilter): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/Conv2D_2_grad/tuple/group_deps: (NoOp): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/Conv2D_2_grad/tuple/control_dependency: (Identity): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/Conv2D_2_grad/tuple/control_dependency_1: (Identity): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/AvgPool2D_1_grad/Shape: (Shape): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/AvgPool2D_1_grad/AvgPoolGrad: (AvgPoolGrad): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/AddN_6: (AddN): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/Relu_1_grad/ReluGrad: (ReluGrad): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/AddN_7: (AddN): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/BiasAdd_1_grad/BiasAddGrad: (BiasAddGrad): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/BiasAdd_1_grad/tuple/group_deps: (NoOp): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/BiasAdd_1_grad/tuple/control_dependency: (Identity): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/BiasAdd_1_grad/tuple/control_dependency_1: (Identity): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/Conv2D_1_grad/ShapeN: (ShapeN): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/Conv2D_1_grad/Conv2DBackpropInput: (Conv2DBackpropInput): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/Conv2D_1_grad/Conv2DBackpropFilter: (Conv2DBackpropFilter): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/Conv2D_1_grad/tuple/group_deps: (NoOp): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/Conv2D_1_grad/tuple/control_dependency: (Identity): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/Conv2D_1_grad/tuple/control_dependency_1: (Identity): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/AvgPool2D_grad/Shape: (Shape): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/AvgPool2D_grad/AvgPoolGrad: (AvgPoolGrad): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/AddN_8: (AddN): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/Relu_grad/ReluGrad: (ReluGrad): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/AddN_9: (AddN): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/BiasAdd_grad/BiasAddGrad: (BiasAddGrad): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/BiasAdd_grad/tuple/group_deps: (NoOp): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/BiasAdd_grad/tuple/control_dependency: (Identity): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/BiasAdd_grad/tuple/control_dependency_1: (Identity): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/Conv2D_grad/ShapeN: (ShapeN): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/Conv2D_grad/Conv2DBackpropInput: (Conv2DBackpropInput): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/Conv2D_grad/Conv2DBackpropFilter: (Conv2DBackpropFilter): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/Conv2D_grad/tuple/group_deps: (NoOp): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/Conv2D_grad/tuple/control_dependency: (Identity): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/Conv2D_grad/tuple/control_dependency_1: (Identity): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/AddN_10: (AddN): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/AddN_11: (AddN): /job:localhost/replica:0/task:0/device:GPU:0
+beta1_power/IsInitialized/VarIsInitializedOp: (VarIsInitializedOp): /job:localhost/replica:0/task:0/device:GPU:0
+beta1_power/Assign: (AssignVariableOp): /job:localhost/replica:0/task:0/device:GPU:0
+beta1_power/Read/ReadVariableOp: (ReadVariableOp): /job:localhost/replica:0/task:0/device:GPU:0
+beta2_power/IsInitialized/VarIsInitializedOp: (VarIsInitializedOp): /job:localhost/replica:0/task:0/device:GPU:0
+beta2_power/Assign: (AssignVariableOp): /job:localhost/replica:0/task:0/device:GPU:0
+beta2_power/Read/ReadVariableOp: (ReadVariableOp): /job:localhost/replica:0/task:0/device:GPU:0
+Variable/Adam/Initializer/zeros: (Fill): /job:localhost/replica:0/task:0/device:GPU:0
+Variable/Adam/IsInitialized/VarIsInitializedOp: (VarIsInitializedOp): /job:localhost/replica:0/task:0/device:GPU:0
+Variable/Adam/Assign: (AssignVariableOp): /job:localhost/replica:0/task:0/device:GPU:0
+Variable/Adam/Read/ReadVariableOp: (ReadVariableOp): /job:localhost/replica:0/task:0/device:GPU:0
+Variable/Adam_1/Initializer/zeros: (Fill): /job:localhost/replica:0/task:0/device:GPU:0
+Variable/Adam_1/IsInitialized/VarIsInitializedOp: (VarIsInitializedOp): /job:localhost/replica:0/task:0/device:GPU:0
+Variable/Adam_1/Assign: (AssignVariableOp): /job:localhost/replica:0/task:0/device:GPU:0
+Variable/Adam_1/Read/ReadVariableOp: (ReadVariableOp): /job:localhost/replica:0/task:0/device:GPU:0
+Variable_1/Adam/IsInitialized/VarIsInitializedOp: (VarIsInitializedOp): /job:localhost/replica:0/task:0/device:GPU:0
+Variable_1/Adam/Assign: (AssignVariableOp): /job:localhost/replica:0/task:0/device:GPU:0
+Variable_1/Adam/Read/ReadVariableOp: (ReadVariableOp): /job:localhost/replica:0/task:0/device:GPU:0
+Variable_1/Adam_1/IsInitialized/VarIsInitializedOp: (VarIsInitializedOp): /job:localhost/replica:0/task:0/device:GPU:0
+Variable_1/Adam_1/Assign: (AssignVariableOp): /job:localhost/replica:0/task:0/device:GPU:0
+Variable_1/Adam_1/Read/ReadVariableOp: (ReadVariableOp): /job:localhost/replica:0/task:0/device:GPU:0
+Variable_2/Adam/Initializer/zeros: (Fill): /job:localhost/replica:0/task:0/device:GPU:0
+Variable_2/Adam/IsInitialized/VarIsInitializedOp: (VarIsInitializedOp): /job:localhost/replica:0/task:0/device:GPU:0
+Variable_2/Adam/Assign: (AssignVariableOp): /job:localhost/replica:0/task:0/device:GPU:0
+Variable_2/Adam/Read/ReadVariableOp: (ReadVariableOp): /job:localhost/replica:0/task:0/device:GPU:0
+Variable_2/Adam_1/Initializer/zeros: (Fill): /job:localhost/replica:0/task:0/device:GPU:0
+Variable_2/Adam_1/IsInitialized/VarIsInitializedOp: (VarIsInitializedOp): /job:localhost/replica:0/task:0/device:GPU:0
+Variable_2/Adam_1/Assign: (AssignVariableOp): /job:localhost/replica:0/task:0/device:GPU:0
+Variable_2/Adam_1/Read/ReadVariableOp: (ReadVariableOp): /job:localhost/replica:0/task:0/device:GPU:0
+Variable_3/Adam/IsInitialized/VarIsInitializedOp: (VarIsInitializedOp): /job:localhost/replica:0/task:0/device:GPU:0
+Variable_3/Adam/Assign: (AssignVariableOp): /job:localhost/replica:0/task:0/device:GPU:0
+Variable_3/Adam/Read/ReadVariableOp: (ReadVariableOp): /job:localhost/replica:0/task:0/device:GPU:0
+Variable_3/Adam_1/IsInitialized/VarIsInitializedOp: (VarIsInitializedOp): /job:localhost/replica:0/task:0/device:GPU:0
+Variable_3/Adam_1/Assign: (AssignVariableOp): /job:localhost/replica:0/task:0/device:GPU:0
+Variable_3/Adam_1/Read/ReadVariableOp: (ReadVariableOp): /job:localhost/replica:0/task:0/device:GPU:0
+Variable_4/Adam/Initializer/zeros: (Fill): /job:localhost/replica:0/task:0/device:GPU:0
+Variable_4/Adam/IsInitialized/VarIsInitializedOp: (VarIsInitializedOp): /job:localhost/replica:0/task:0/device:GPU:0
+Variable_4/Adam/Assign: (AssignVariableOp): /job:localhost/replica:0/task:0/device:GPU:0
+Variable_4/Adam/Read/ReadVariableOp: (ReadVariableOp): /job:localhost/replica:0/task:0/device:GPU:0
+Variable_4/Adam_1/Initializer/zeros: (Fill): /job:localhost/replica:0/task:0/device:GPU:0
+Variable_4/Adam_1/IsInitialized/VarIsInitializedOp: (VarIsInitializedOp): /job:localhost/replica:0/task:0/device:GPU:0
+Variable_4/Adam_1/Assign: (AssignVariableOp): /job:localhost/replica:0/task:0/device:GPU:0
+Variable_4/Adam_1/Read/ReadVariableOp: (ReadVariableOp): /job:localhost/replica:0/task:0/device:GPU:0
+Variable_5/Adam/IsInitialized/VarIsInitializedOp: (VarIsInitializedOp): /job:localhost/replica:0/task:0/device:GPU:0
+Variable_5/Adam/Assign: (AssignVariableOp): /job:localhost/replica:0/task:0/device:GPU:0
+Variable_5/Adam/Read/ReadVariableOp: (ReadVariableOp): /job:localhost/replica:0/task:0/device:GPU:0
+Variable_5/Adam_1/IsInitialized/VarIsInitializedOp: (VarIsInitializedOp): /job:localhost/replica:0/task:0/device:GPU:0
+Variable_5/Adam_1/Assign: (AssignVariableOp): /job:localhost/replica:0/task:0/device:GPU:0
+Variable_5/Adam_1/Read/ReadVariableOp: (ReadVariableOp): /job:localhost/replica:0/task:0/device:GPU:0
+Variable_6/Adam/Initializer/zeros: (Fill): /job:localhost/replica:0/task:0/device:GPU:0
+Variable_6/Adam/IsInitialized/VarIsInitializedOp: (VarIsInitializedOp): /job:localhost/replica:0/task:0/device:GPU:0
+Variable_6/Adam/Assign: (AssignVariableOp): /job:localhost/replica:0/task:0/device:GPU:0
+Variable_6/Adam/Read/ReadVariableOp: (ReadVariableOp): /job:localhost/replica:0/task:0/device:GPU:0
+Variable_6/Adam_1/Initializer/zeros: (Fill): /job:localhost/replica:0/task:0/device:GPU:0
+Variable_6/Adam_1/IsInitialized/VarIsInitializedOp: (VarIsInitializedOp): /job:localhost/replica:0/task:0/device:GPU:0
+Variable_6/Adam_1/Assign: (AssignVariableOp): /job:localhost/replica:0/task:0/device:GPU:0
+Variable_6/Adam_1/Read/ReadVariableOp: (ReadVariableOp): /job:localhost/replica:0/task:0/device:GPU:0
+Variable_7/Adam/Initializer/zeros: (Fill): /job:localhost/replica:0/task:0/device:GPU:0
+Variable_7/Adam/IsInitialized/VarIsInitializedOp: (VarIsInitializedOp): /job:localhost/replica:0/task:0/device:GPU:0
+Variable_7/Adam/Assign: (AssignVariableOp): /job:localhost/replica:0/task:0/device:GPU:0
+Variable_7/Adam/Read/ReadVariableOp: (ReadVariableOp): /job:localhost/replica:0/task:0/device:GPU:0
+Variable_7/Adam_1/Initializer/zeros: (Fill): /job:localhost/replica:0/task:0/device:GPU:0
+Variable_7/Adam_1/IsInitialized/VarIsInitializedOp: (VarIsInitializedOp): /job:localhost/replica:0/task:0/device:GPU:0
+Variable_7/Adam_1/Assign: (AssignVariableOp): /job:localhost/replica:0/task:0/device:GPU:0
+Variable_7/Adam_1/Read/ReadVariableOp: (ReadVariableOp): /job:localhost/replica:0/task:0/device:GPU:0
+Variable_8/Adam/Initializer/zeros: (Fill): /job:localhost/replica:0/task:0/device:GPU:0
+Variable_8/Adam/IsInitialized/VarIsInitializedOp: (VarIsInitializedOp): /job:localhost/replica:0/task:0/device:GPU:0
+Variable_8/Adam/Assign: (AssignVariableOp): /job:localhost/replica:0/task:0/device:GPU:0
+Variable_8/Adam/Read/ReadVariableOp: (ReadVariableOp): /job:localhost/replica:0/task:0/device:GPU:0
+Variable_8/Adam_1/Initializer/zeros: (Fill): /job:localhost/replica:0/task:0/device:GPU:0
+Variable_8/Adam_1/IsInitialized/VarIsInitializedOp: (VarIsInitializedOp): /job:localhost/replica:0/task:0/device:GPU:0
+Variable_8/Adam_1/Assign: (AssignVariableOp): /job:localhost/replica:0/task:0/device:GPU:0
+Variable_8/Adam_1/Read/ReadVariableOp: (ReadVariableOp): /job:localhost/replica:0/task:0/device:GPU:0
+Variable_9/Adam/IsInitialized/VarIsInitializedOp: (VarIsInitializedOp): /job:localhost/replica:0/task:0/device:GPU:0
+Variable_9/Adam/Assign: (AssignVariableOp): /job:localhost/replica:0/task:0/device:GPU:0
+Variable_9/Adam/Read/ReadVariableOp: (ReadVariableOp): /job:localhost/replica:0/task:0/device:GPU:0
+Variable_9/Adam_1/IsInitialized/VarIsInitializedOp: (VarIsInitializedOp): /job:localhost/replica:0/task:0/device:GPU:0
+Variable_9/Adam_1/Assign: (AssignVariableOp): /job:localhost/replica:0/task:0/device:GPU:0
+Variable_9/Adam_1/Read/ReadVariableOp: (ReadVariableOp): /job:localhost/replica:0/task:0/device:GPU:0
+Variable_10/Adam/Initializer/zeros: (Fill): /job:localhost/replica:0/task:0/device:GPU:0
+Variable_10/Adam/IsInitialized/VarIsInitializedOp: (VarIsInitializedOp): /job:localhost/replica:0/task:0/device:GPU:0
+Variable_10/Adam/Assign: (AssignVariableOp): /job:localhost/replica:0/task:0/device:GPU:0
+Variable_10/Adam/Read/ReadVariableOp: (ReadVariableOp): /job:localhost/replica:0/task:0/device:GPU:0
+Variable_10/Adam_1/Initializer/zeros: (Fill): /job:localhost/replica:0/task:0/device:GPU:0
+Variable_10/Adam_1/IsInitialized/VarIsInitializedOp: (VarIsInitializedOp): /job:localhost/replica:0/task:0/device:GPU:0
+Variable_10/Adam_1/Assign: (AssignVariableOp): /job:localhost/replica:0/task:0/device:GPU:0
+Variable_10/Adam_1/Read/ReadVariableOp: (ReadVariableOp): /job:localhost/replica:0/task:0/device:GPU:0
+Variable_11/Adam/IsInitialized/VarIsInitializedOp: (VarIsInitializedOp): /job:localhost/replica:0/task:0/device:GPU:0
+Variable_11/Adam/Assign: (AssignVariableOp): /job:localhost/replica:0/task:0/device:GPU:0
+Variable_11/Adam/Read/ReadVariableOp: (ReadVariableOp): /job:localhost/replica:0/task:0/device:GPU:0
+Variable_11/Adam_1/IsInitialized/VarIsInitializedOp: (VarIsInitializedOp): /job:localhost/replica:0/task:0/device:GPU:0
+Variable_11/Adam_1/Assign: (AssignVariableOp): /job:localhost/replica:0/task:0/device:GPU:0
+Variable_11/Adam_1/Read/ReadVariableOp: (ReadVariableOp): /job:localhost/replica:0/task:0/device:GPU:0
+Adam/update_Variable/ResourceApplyAdam/ReadVariableOp: (ReadVariableOp): /job:localhost/replica:0/task:0/device:GPU:0
+Adam/update_Variable/ResourceApplyAdam/ReadVariableOp_1: (ReadVariableOp): /job:localhost/replica:0/task:0/device:GPU:0
+Adam/update_Variable/ResourceApplyAdam: (ResourceApplyAdam): /job:localhost/replica:0/task:0/device:GPU:0
+Adam/update_Variable_1/ResourceApplyAdam/ReadVariableOp: (ReadVariableOp): /job:localhost/replica:0/task:0/device:GPU:0
+Adam/update_Variable_1/ResourceApplyAdam/ReadVariableOp_1: (ReadVariableOp): /job:localhost/replica:0/task:0/device:GPU:0
+Adam/update_Variable_1/ResourceApplyAdam: (ResourceApplyAdam): /job:localhost/replica:0/task:0/device:GPU:0
+Adam/update_Variable_2/ResourceApplyAdam/ReadVariableOp: (ReadVariableOp): /job:localhost/replica:0/task:0/device:GPU:0
+Adam/update_Variable_2/ResourceApplyAdam/ReadVariableOp_1: (ReadVariableOp): /job:localhost/replica:0/task:0/device:GPU:0
+Adam/update_Variable_2/ResourceApplyAdam: (ResourceApplyAdam): /job:localhost/replica:0/task:0/device:GPU:0
+Adam/update_Variable_3/ResourceApplyAdam/ReadVariableOp: (ReadVariableOp): /job:localhost/replica:0/task:0/device:GPU:0
+Adam/update_Variable_3/ResourceApplyAdam/ReadVariableOp_1: (ReadVariableOp): /job:localhost/replica:0/task:0/device:GPU:0
+Adam/update_Variable_3/ResourceApplyAdam: (ResourceApplyAdam): /job:localhost/replica:0/task:0/device:GPU:0
+Adam/update_Variable_4/ResourceApplyAdam/ReadVariableOp: (ReadVariableOp): /job:localhost/replica:0/task:0/device:GPU:0
+Adam/update_Variable_4/ResourceApplyAdam/ReadVariableOp_1: (ReadVariableOp): /job:localhost/replica:0/task:0/device:GPU:0
+Adam/update_Variable_4/ResourceApplyAdam: (ResourceApplyAdam): /job:localhost/replica:0/task:0/device:GPU:0
+Adam/update_Variable_5/ResourceApplyAdam/ReadVariableOp: (ReadVariableOp): /job:localhost/replica:0/task:0/device:GPU:0
+Adam/update_Variable_5/ResourceApplyAdam/ReadVariableOp_1: (ReadVariableOp): /job:localhost/replica:0/task:0/device:GPU:0
+Adam/update_Variable_5/ResourceApplyAdam: (ResourceApplyAdam): /job:localhost/replica:0/task:0/device:GPU:0
+Adam/update_Variable_6/ResourceApplyAdam/ReadVariableOp: (ReadVariableOp): /job:localhost/replica:0/task:0/device:GPU:0
+Adam/update_Variable_6/ResourceApplyAdam/ReadVariableOp_1: (ReadVariableOp): /job:localhost/replica:0/task:0/device:GPU:0
+Adam/update_Variable_6/ResourceApplyAdam: (ResourceApplyAdam): /job:localhost/replica:0/task:0/device:GPU:0
+Adam/update_Variable_7/ResourceApplyAdam/ReadVariableOp: (ReadVariableOp): /job:localhost/replica:0/task:0/device:GPU:0
+Adam/update_Variable_7/ResourceApplyAdam/ReadVariableOp_1: (ReadVariableOp): /job:localhost/replica:0/task:0/device:GPU:0
+Adam/update_Variable_7/ResourceApplyAdam: (ResourceApplyAdam): /job:localhost/replica:0/task:0/device:GPU:0
+Adam/update_Variable_8/ResourceApplyAdam/ReadVariableOp: (ReadVariableOp): /job:localhost/replica:0/task:0/device:GPU:0
+Adam/update_Variable_8/ResourceApplyAdam/ReadVariableOp_1: (ReadVariableOp): /job:localhost/replica:0/task:0/device:GPU:0
+Adam/update_Variable_8/ResourceApplyAdam: (ResourceApplyAdam): /job:localhost/replica:0/task:0/device:GPU:0
+Adam/update_Variable_9/ResourceApplyAdam/ReadVariableOp: (ReadVariableOp): /job:localhost/replica:0/task:0/device:GPU:0
+Adam/update_Variable_9/ResourceApplyAdam/ReadVariableOp_1: (ReadVariableOp): /job:localhost/replica:0/task:0/device:GPU:0
+Adam/update_Variable_9/ResourceApplyAdam: (ResourceApplyAdam): /job:localhost/replica:0/task:0/device:GPU:0
+Adam/update_Variable_10/ResourceApplyAdam/ReadVariableOp: (ReadVariableOp): /job:localhost/replica:0/task:0/device:GPU:0
+Adam/update_Variable_10/ResourceApplyAdam/ReadVariableOp_1: (ReadVariableOp): /job:localhost/replica:0/task:0/device:GPU:0
+Adam/update_Variable_10/ResourceApplyAdam: (ResourceApplyAdam): /job:localhost/replica:0/task:0/device:GPU:0
+Adam/update_Variable_11/ResourceApplyAdam/ReadVariableOp: (ReadVariableOp): /job:localhost/replica:0/task:0/device:GPU:0
+Adam/update_Variable_11/ResourceApplyAdam/ReadVariableOp_1: (ReadVariableOp): /job:localhost/replica:0/task:0/device:GPU:0
+Adam/update_Variable_11/ResourceApplyAdam: (ResourceApplyAdam): /job:localhost/replica:0/task:0/device:GPU:0
+Adam/ReadVariableOp: (ReadVariableOp): /job:localhost/replica:0/task:0/device:GPU:0
+Adam/mul: (Mul): /job:localhost/replica:0/task:0/device:GPU:0
+Adam/AssignVariableOp: (AssignVariableOp): /job:localhost/replica:0/task:0/device:GPU:0
+Adam/ReadVariableOp_1: (ReadVariableOp): /job:localhost/replica:0/task:0/device:GPU:0
+Adam/ReadVariableOp_2: (ReadVariableOp): /job:localhost/replica:0/task:0/device:GPU:0
+Adam/mul_1: (Mul): /job:localhost/replica:0/task:0/device:GPU:0
+Adam/AssignVariableOp_1: (AssignVariableOp): /job:localhost/replica:0/task:0/device:GPU:0
+Adam/ReadVariableOp_3: (ReadVariableOp): /job:localhost/replica:0/task:0/device:GPU:0
+Adam/update: (NoOp): /job:localhost/replica:0/task:0/device:GPU:0
+Adam: (AssignAddVariableOp): /job:localhost/replica:0/task:0/device:CPU:0
+one_hot_x: (OneHot): /job:localhost/replica:0/task:0/device:GPU:0
+one_hot_y: (OneHot): /job:localhost/replica:0/task:0/device:GPU:0
+init: (NoOp): /job:localhost/replica:0/task:0/device:GPU:0
+init_1: (NoOp): /job:localhost/replica:0/task:0/device:GPU:0
+num_classes: (Const): /job:localhost/replica:0/task:0/device:GPU:0
+classes: (Const): /job:localhost/replica:0/task:0/device:CPU:0
+architecture: (Const): /job:localhost/replica:0/task:0/device:CPU:0
+activation_functions: (Const): /job:localhost/replica:0/task:0/device:CPU:0
+widths: (Const): /job:localhost/replica:0/task:0/device:GPU:0
+strides: (Const): /job:localhost/replica:0/task:0/device:GPU:0
+dilations: (Const): /job:localhost/replica:0/task:0/device:GPU:0
+feature_maps: (Const): /job:localhost/replica:0/task:0/device:GPU:0
+vocab_size: (Const): /job:localhost/replica:0/task:0/device:GPU:0
+max_len: (Const): /job:localhost/replica:0/task:0/device:GPU:0
+l2: (Const): /job:localhost/replica:0/task:0/device:GPU:0
+x_input: (Placeholder): /job:localhost/replica:0/task:0/device:GPU:0
+y_input: (Placeholder): /job:localhost/replica:0/task:0/device:GPU:0
+truncated_normal/shape: (Const): /job:localhost/replica:0/task:0/device:GPU:0
+truncated_normal/mean: (Const): /job:localhost/replica:0/task:0/device:GPU:0
+truncated_normal/stddev: (Const): /job:localhost/replica:0/task:0/device:GPU:0
+Variable: (VarHandleOp): /job:localhost/replica:0/task:0/device:GPU:0
+truncated_normal_1/shape: (Const): /job:localhost/replica:0/task:0/device:GPU:0
+truncated_normal_1/mean: (Const): /job:localhost/replica:0/task:0/device:GPU:0
+truncated_normal_1/stddev: (Const): /job:localhost/replica:0/task:0/device:GPU:0
+Variable_1: (VarHandleOp): /job:localhost/replica:0/task:0/device:GPU:0
+truncated_normal_2/shape: (Const): /job:localhost/replica:0/task:0/device:GPU:0
+truncated_normal_2/mean: (Const): /job:localhost/replica:0/task:0/device:GPU:0
+truncated_normal_2/stddev: (Const): /job:localhost/replica:0/task:0/device:GPU:0
+Variable_2: (VarHandleOp): /job:localhost/replica:0/task:0/device:GPU:0
+truncated_normal_3/shape: (Const): /job:localhost/replica:0/task:0/device:GPU:0
+truncated_normal_3/mean: (Const): /job:localhost/replica:0/task:0/device:GPU:0
+truncated_normal_3/stddev: (Const): /job:localhost/replica:0/task:0/device:GPU:0
+Variable_3: (VarHandleOp): /job:localhost/replica:0/task:0/device:GPU:0
+truncated_normal_4/shape: (Const): /job:localhost/replica:0/task:0/device:GPU:0
+truncated_normal_4/mean: (Const): /job:localhost/replica:0/task:0/device:GPU:0
+truncated_normal_4/stddev: (Const): /job:localhost/replica:0/task:0/device:GPU:0
+Variable_4: (VarHandleOp): /job:localhost/replica:0/task:0/device:GPU:0
+truncated_normal_5/shape: (Const): /job:localhost/replica:0/task:0/device:GPU:0
+truncated_normal_5/mean: (Const): /job:localhost/replica:0/task:0/device:GPU:0
+truncated_normal_5/stddev: (Const): /job:localhost/replica:0/task:0/device:GPU:0
+Variable_5: (VarHandleOp): /job:localhost/replica:0/task:0/device:GPU:0
+truncated_normal_6/shape: (Const): /job:localhost/replica:0/task:0/device:GPU:0
+truncated_normal_6/mean: (Const): /job:localhost/replica:0/task:0/device:GPU:0
+truncated_normal_6/stddev: (Const): /job:localhost/replica:0/task:0/device:GPU:0
+Variable_6: (VarHandleOp): /job:localhost/replica:0/task:0/device:GPU:0
+truncated_normal_7/shape: (Const): /job:localhost/replica:0/task:0/device:GPU:0
+truncated_normal_7/mean: (Const): /job:localhost/replica:0/task:0/device:GPU:0
+truncated_normal_7/stddev: (Const): /job:localhost/replica:0/task:0/device:GPU:0
+Variable_7: (VarHandleOp): /job:localhost/replica:0/task:0/device:GPU:0
+truncated_normal_8/shape: (Const): /job:localhost/replica:0/task:0/device:GPU:0
+truncated_normal_8/mean: (Const): /job:localhost/replica:0/task:0/device:GPU:0
+truncated_normal_8/stddev: (Const): /job:localhost/replica:0/task:0/device:GPU:0
+Variable_8: (VarHandleOp): /job:localhost/replica:0/task:0/device:GPU:0
+truncated_normal_9/shape: (Const): /job:localhost/replica:0/task:0/device:GPU:0
+truncated_normal_9/mean: (Const): /job:localhost/replica:0/task:0/device:GPU:0
+truncated_normal_9/stddev: (Const): /job:localhost/replica:0/task:0/device:GPU:0
+Variable_9: (VarHandleOp): /job:localhost/replica:0/task:0/device:GPU:0
+truncated_normal_10/shape: (Const): /job:localhost/replica:0/task:0/device:GPU:0
+truncated_normal_10/mean: (Const): /job:localhost/replica:0/task:0/device:GPU:0
+truncated_normal_10/stddev: (Const): /job:localhost/replica:0/task:0/device:GPU:0
+Variable_10: (VarHandleOp): /job:localhost/replica:0/task:0/device:GPU:0
+truncated_normal_11/shape: (Const): /job:localhost/replica:0/task:0/device:GPU:0
+truncated_normal_11/mean: (Const): /job:localhost/replica:0/task:0/device:GPU:0
+truncated_normal_11/stddev: (Const): /job:localhost/replica:0/task:0/device:GPU:0
+Variable_11: (VarHandleOp): /job:localhost/replica:0/task:0/device:GPU:0
+Reshape/shape: (Const): /job:localhost/replica:0/task:0/device:GPU:0
+dropout/Const: (Const): /job:localhost/replica:0/task:0/device:GPU:0
+dropout/GreaterEqual/y: (Const): /job:localhost/replica:0/task:0/device:GPU:0
+dropout/Const_1: (Const): /job:localhost/replica:0/task:0/device:GPU:0
+dropout_1/Const: (Const): /job:localhost/replica:0/task:0/device:GPU:0
+dropout_1/GreaterEqual/y: (Const): /job:localhost/replica:0/task:0/device:GPU:0
+dropout_1/Const_1: (Const): /job:localhost/replica:0/task:0/device:GPU:0
+prediction/dimension: (Const): /job:localhost/replica:0/task:0/device:GPU:0
+add_2/x: (Const): /job:localhost/replica:0/task:0/device:GPU:0
+softmax_cross_entropy_with_logits/Rank: (Const): /job:localhost/replica:0/task:0/device:GPU:0
+softmax_cross_entropy_with_logits/Rank_1: (Const): /job:localhost/replica:0/task:0/device:GPU:0
+softmax_cross_entropy_with_logits/Sub/y: (Const): /job:localhost/replica:0/task:0/device:GPU:0
+softmax_cross_entropy_with_logits/Slice/size: (Const): /job:localhost/replica:0/task:0/device:GPU:0
+softmax_cross_entropy_with_logits/concat/values_0: (Const): /job:localhost/replica:0/task:0/device:GPU:0
+softmax_cross_entropy_with_logits/concat/axis: (Const): /job:localhost/replica:0/task:0/device:GPU:0
+softmax_cross_entropy_with_logits/Rank_2: (Const): /job:localhost/replica:0/task:0/device:GPU:0
+softmax_cross_entropy_with_logits/Sub_1/y: (Const): /job:localhost/replica:0/task:0/device:GPU:0
+softmax_cross_entropy_with_logits/Slice_1/size: (Const): /job:localhost/replica:0/task:0/device:GPU:0
+softmax_cross_entropy_with_logits/concat_1/values_0: (Const): /job:localhost/replica:0/task:0/device:GPU:0
+softmax_cross_entropy_with_logits/concat_1/axis: (Const): /job:localhost/replica:0/task:0/device:GPU:0
+softmax_cross_entropy_with_logits/Sub_2/y: (Const): /job:localhost/replica:0/task:0/device:GPU:0
+softmax_cross_entropy_with_logits/Slice_2/begin: (Const): /job:localhost/replica:0/task:0/device:GPU:0
+Const: (Const): /job:localhost/replica:0/task:0/device:GPU:0
+mul/x: (Const): /job:localhost/replica:0/task:0/device:GPU:0
+ArgMax/dimension: (Const): /job:localhost/replica:0/task:0/device:GPU:0
+Const_1: (Const): /job:localhost/replica:0/task:0/device:GPU:0
+global_step/Initializer/initial_value: (Const): /job:localhost/replica:0/task:0/device:CPU:0
+global_step: (VarHandleOp): /job:localhost/replica:0/task:0/device:CPU:0
+gradients/Shape: (Const): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/grad_ys_0/Const: (Const): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/Mean_grad/Reshape/shape: (Const): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/Mean_grad/Size: (Const): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/Mean_grad/GatherV2/axis: (Const): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/Mean_grad/Const: (Const): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/softmax_cross_entropy_with_logits/Reshape_2_grad/Reshape/shape: (Const): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/softmax_cross_entropy_with_logits_grad/ExpandDims/dim: (Const): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/softmax_cross_entropy_with_logits_grad/ExpandDims_1/dim: (Const): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/softmax_cross_entropy_with_logits/Reshape_grad/Reshape/shape: (Const): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/dropout_1/SelectV2_grad/zeros: (Const): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/dropout_1/SelectV2_grad/Shape_2: (Const): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/dropout_1/SelectV2_grad/Sum_1/reduction_indices: (Const): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/dropout_1/Mul_grad/Shape_1: (Const): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/dropout_1/Mul_grad/Sum/reduction_indices: (Const): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/add_1_grad/Shape_1: (Const): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/add_1_grad/Sum/reduction_indices: (Const): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/dropout/SelectV2_grad/zeros: (Const): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/dropout/SelectV2_grad/Shape_2: (Const): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/dropout/SelectV2_grad/Sum_1/reduction_indices: (Const): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/dropout/Mul_grad/Shape_1: (Const): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/dropout/Mul_grad/Sum/reduction_indices: (Const): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/add_grad/Shape_1: (Const): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/add_grad/Sum/reduction_indices: (Const): /job:localhost/replica:0/task:0/device:GPU:0
+gradients/Reshape_grad/Reshape/shape: (Const): /job:localhost/replica:0/task:0/device:GPU:0
+beta1_power/Initializer/initial_value: (Const): /job:localhost/replica:0/task:0/device:GPU:0
+beta1_power: (VarHandleOp): /job:localhost/replica:0/task:0/device:GPU:0
+beta2_power/Initializer/initial_value: (Const): /job:localhost/replica:0/task:0/device:GPU:0
+beta2_power: (VarHandleOp): /job:localhost/replica:0/task:0/device:GPU:0
+Variable/Adam/Initializer/zeros/shape_as_tensor: (Const): /job:localhost/replica:0/task:0/device:GPU:0
+Variable/Adam/Initializer/zeros/Const: (Const): /job:localhost/replica:0/task:0/device:GPU:0
+Variable/Adam: (VarHandleOp): /job:localhost/replica:0/task:0/device:GPU:0
+Variable/Adam_1/Initializer/zeros/shape_as_tensor: (Const): /job:localhost/replica:0/task:0/device:GPU:0
+Variable/Adam_1/Initializer/zeros/Const: (Const): /job:localhost/replica:0/task:0/device:GPU:0
+Variable/Adam_1: (VarHandleOp): /job:localhost/replica:0/task:0/device:GPU:0
+Variable_1/Adam/Initializer/zeros: (Const): /job:localhost/replica:0/task:0/device:GPU:0
+Variable_1/Adam: (VarHandleOp): /job:localhost/replica:0/task:0/device:GPU:0
+Variable_1/Adam_1/Initializer/zeros: (Const): /job:localhost/replica:0/task:0/device:GPU:0
+Variable_1/Adam_1: (VarHandleOp): /job:localhost/replica:0/task:0/device:GPU:0
+Variable_2/Adam/Initializer/zeros/shape_as_tensor: (Const): /job:localhost/replica:0/task:0/device:GPU:0
+Variable_2/Adam/Initializer/zeros/Const: (Const): /job:localhost/replica:0/task:0/device:GPU:0
+Variable_2/Adam: (VarHandleOp): /job:localhost/replica:0/task:0/device:GPU:0
+Variable_2/Adam_1/Initializer/zeros/shape_as_tensor: (Const): /job:localhost/replica:0/task:0/device:GPU:0
+Variable_2/Adam_1/Initializer/zeros/Const: (Const): /job:localhost/replica:0/task:0/device:GPU:0
+Variable_2/Adam_1: (VarHandleOp): /job:localhost/replica:0/task:0/device:GPU:0
+Variable_3/Adam/Initializer/zeros: (Const): /job:localhost/replica:0/task:0/device:GPU:0
+Variable_3/Adam: (VarHandleOp): /job:localhost/replica:0/task:0/device:GPU:0
+Variable_3/Adam_1/Initializer/zeros: (Const): /job:localhost/replica:0/task:0/device:GPU:0
+Variable_3/Adam_1: (VarHandleOp): /job:localhost/replica:0/task:0/device:GPU:0
+Variable_4/Adam/Initializer/zeros/shape_as_tensor: (Const): /job:localhost/replica:0/task:0/device:GPU:0
+Variable_4/Adam/Initializer/zeros/Const: (Const): /job:localhost/replica:0/task:0/device:GPU:0
+Variable_4/Adam: (VarHandleOp): /job:localhost/replica:0/task:0/device:GPU:0
+Variable_4/Adam_1/Initializer/zeros/shape_as_tensor: (Const): /job:localhost/replica:0/task:0/device:GPU:0
+Variable_4/Adam_1/Initializer/zeros/Const: (Const): /job:localhost/replica:0/task:0/device:GPU:0
+Variable_4/Adam_1: (VarHandleOp): /job:localhost/replica:0/task:0/device:GPU:0
+Variable_5/Adam/Initializer/zeros: (Const): /job:localhost/replica:0/task:0/device:GPU:0
+Variable_5/Adam: (VarHandleOp): /job:localhost/replica:0/task:0/device:GPU:0
+Variable_5/Adam_1/Initializer/zer*******************************************************************************
+**                                  OPTIONS                                  **
+*******************************************************************************
+               Root: Data/Animalia
+        Train batch: 32
+         Test batch: 32
+             Epochs: 100
+            Dropout: 0.50
+   Number of layers: 8
+          Optimizer: ADAM
+      Learning rate: 0.001000
+      L2 regulation: 0.001000
+   Not saving graph:
+  Not saving report:
+   Not saving model:
+       Architecture: conv    pool    conv    pool    conv    pool    fc      fc      
+          Functions: relu    avg     relu    avg     relu    avg     relu    relu    
+             Widths: 20      10      20      15      35      15      1000    500     
+            Strides: 1       10      1       15      1       15      
+       Feature maps: 64      -       32      -       32      -       -       -       
+          Dilations: 1       -       1       -       1       -       -       -       
+
+*******************************************************************************
+**                                   FILES                                   **
+*******************************************************************************
+Train
+	R1.fa
+	CACTA.fa
+	HELITRON.fa
+	L1.fa
+	HAT.fa
+	I.fa
+	TRNA.fa
+	GYPSY.fa
+	CR1.fa
+	LINE.fa
+	KOLOBOK.fa
+	LTR.fa
+	ACADEM-1.fa
+	DIRS.fa
+	COPIA.fa
+	TC1MARINER.fa
+	LARD.fa
+	RTE.fa
+	MERLIN.fa
+	PIFHARBINGER.fa
+	MULE.fa
+	CRYPTON.fa
+	P.fa
+	BELPAO.fa
+	PLE.fa
+	ERV.fa
+	ALU.fa
+	PIGGYBAC.fa
+	TIR.fa
+	SINE.fa
+Test
+	R1.fa
+	CACTA.fa
+	HELITRON.fa
+	L1.fa
+	HAT.fa
+	I.fa
+	TRNA.fa
+	GYPSY.fa
+	CR1.fa
+	LINE.fa
+	KOLOBOK.fa
+	LTR.fa
+	ACADEM-1.fa
+	DIRS.fa
+	COPIA.fa
+	TC1MARINER.fa
+	LARD.fa
+	RTE.fa
+	MERLIN.fa
+	PIFHARBINGER.fa
+	MULE.fa
+	CRYPTON.fa
+	P.fa
+	BELPAO.fa
+	PLE.fa
+	ERV.fa
+	ALU.fa
+	PIGGYBAC.fa
+	TIR.fa
+	SINE.fa
+
+*******************************************************************************
+**                            CLASSIFICATION INFO                            **
+*******************************************************************************
+            Classes: R1, CACTA, HELITRON, L1, HAT, I, TRNA, GYPSY, CR1, LINE, KOLOBOK, LTR, ACADEM-1, DIRS, COPIA, TC1MARINER, LARD, RTE, MERLIN, PIFHARBINGER, MULE, CRYPTON, P, BELPAO, PLE, ERV, ALU, PIGGYBAC, TIR, SINE
+         Train size: 77969
+          Test size: 19493
+   Longest sequence: 18951
+    Vocabulary size: 6
+
+Valores únicos em y_test: [0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27
+ 28 29]
+Valores únicos em predictions: [ 0  2  3  4  5  6  7  8  9 13 14 15 17 23 25 26 28 29]
+Tipo de y_test: <class 'numpy.ndarray'>  - Shape: (19493,)
+Tipo de predictions: <class 'numpy.ndarray'>  - Shape: (19493,)
+2026-11-19T11:26:24.445711: [0, np.float64(0.9738538620700946), np.float64(0.9738538620701431), np.float64(0.6078079310521414)]
+Valores únicos em y_test: [0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27
+ 28 29]
+Valores únicos em predictions: [ 0  2  3  4  5  6  7  8  9 13 14 15 17 19 23 25 26 28 29]
+Tipo de y_test: <class 'numpy.ndarray'>  - Shape: (19493,)
+Tipo de predictions: <class 'numpy.ndarray'>  - Shape: (19493,)
+2026-11-19T11:27:54.963774: [1, np.float64(0.978802647104038), np.float64(0.9788026471040869), np.float64(0.6820397065612948)]
+Valores únicos em y_test: [0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27
+ 28 29]
+Valores únicos em predictions: [ 0  2  3  4  5  6  7  8  9 13 14 15 16 17 19 23 25 26 28 29]
+Tipo de y_test: <class 'numpy.ndarray'>  - Shape: (19493,)
+Tipo de predictions: <class 'numpy.ndarray'>  - Shape: (19493,)
+2026-11-19T11:29:18.971947: [2, np.float64(0.9793122317412586), np.float64(0.9793122317413071), np.float64(0.6896834761195972)]
+Valores únicos em y_test: [0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27
+ 28 29]
+Valores únicos em predictions: [ 0  2  3  4  5  6  7  8  9 11 13 14 15 16 17 19 23 25 26 28 29]
+Tipo de y_test: <class 'numpy.ndarray'>  - Shape: (19493,)
+Tipo de predictions: <class 'numpy.ndarray'>  - Shape: (19493,)
+2026-11-19T11:30:44.200228: [3, np.float64(0.9812787496365712), np.float64(0.98127874963662), np.float64(0.7191812445492884)]
+Valores únicos em y_test: [0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27
+ 28 29]
+Valores únicos em predictions: [ 0  2  3  4  5  6  7  8  9 13 14 15 16 17 19 23 25 26 28 29]
+Tipo de y_test: <class 'numpy.ndarray'>  - Shape: (19493,)
+Tipo de predictions: <class 'numpy.ndarray'>  - Shape: (19493,)
+2026-11-19T11:32:22.694960: [4, np.float64(0.9819011953008264), np.float64(0.9819011953008755), np.float64(0.7285179295131212)]
+Valores únicos em y_test: [0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27
+ 28 29]
+Valores únicos em predictions: [ 0  2  3  4  5  6  7  8  9 11 12 13 14 15 16 17 19 20 23 25 26 28 29]
+Tipo de y_test: <class 'numpy.ndarray'>  - Shape: (19493,)
+Tipo de predictions: <class 'numpy.ndarray'>  - Shape: (19493,)
+2026-11-19T11:33:52.922618: [5, np.float64(0.982208998101832), np.float64(0.982208998101881), np.float64(0.7331349715282033)]
+Valores únicos em y_test: [0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27
+ 28 29]
+Valores únicos em predictions: [ 0  2  3  4  5  6  7  8  9 11 13 14 15 16 17 19 23 25 26 28 29]
+Tipo de y_test: <class 'numpy.ndarray'>  - Shape: (19493,)
+Tipo de predictions: <class 'numpy.ndarray'>  - Shape: (19493,)
+2026-11-19T11:35:28.685234: [6, np.float64(0.9831597667538267), np.float64(0.9831597667538757), np.float64(0.7473965013081235)]
+Valores únicos em y_test: [0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27
+ 28 29]
+Valores únicos em predictions: [ 0  2  3  4  5  6  7  8  9 11 13 14 15 16 17 19 23 25 26 28 29]
+Tipo de y_test: <class 'numpy.ndarray'>  - Shape: (19493,)
+Tipo de predictions: <class 'numpy.ndarray'>  - Shape: (19493,)
+2026-11-19T11:36:52.439424: [7, np.float64(0.9836180509242126), np.float64(0.9836180509242617), np.float64(0.7542707638639125)]
+Valores únicos em y_test: [0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27
+ 28 29]
+Valores únicos em predictions: [ 0  2  3  4  5  6  7  8  9 11 13 14 15 16 17 19 23 25 26 28 29]
+Tipo de y_test: <class 'numpy.ndarray'>  - Shape: (19493,)
+Tipo de predictions: <class 'numpy.ndarray'>  - Shape: (19493,)
+2026-11-19T11:38:25.199830: [8, np.float64(0.983730911951248), np.float64(0.983730911951297), np.float64(0.7559636792694425)]
+Valores únicos em y_test: [0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27
+ 28 29]
+Valores únicos em predictions: [ 0  2  3  4  5  6  7  8  9 11 13 14 15 16 17 19 23 25 26 28 29]
+Tipo de y_test: <class 'numpy.ndarray'>  - Shape: (19493,)
+Tipo de predictions: <class 'numpy.ndarray'>  - Shape: (19493,)
+2026-11-19T11:39:58.137150: [9, np.float64(0.9843636177088706), np.float64(0.9843636177089193), np.float64(0.7654542656337779)]
+Valores únicos em y_test: [0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27
+ 28 29]
+Valores únicos em predictions: [ 0  2  3  4  5  6  7  8  9 11 13 14 15 16 17 19 20 23 25 26 28 29]
+Tipo de y_test: <class 'numpy.ndarray'>  - Shape: (19493,)
+Tipo de predictions: <class 'numpy.ndarray'>  - Shape: (19493,)
+2026-11-19T11:41:29.217607: [10, np.float64(0.9843704577711151), np.float64(0.9843704577711639), np.float64(0.7655568665674465)]
+Valores únicos em y_test: [0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27
+ 28 29]
+Valores únicos em predictions: [ 0  2  3  4  5  6  7  8  9 11 13 14 15 16 17 19 23 25 26 28 29]
+Tipo de y_test: <class 'numpy.ndarray'>  - Shape: (19493,)
+Tipo de predictions: <class 'numpy.ndarray'>  - Shape: (19493,)
+2026-11-19T11:42:56.718975: [11, np.float64(0.9846885206654874), np.float64(0.9846885206655362), np.float64(0.7703278099830313)]
+Valores únicos em y_test: [0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27
+ 28 29]
+Valores únicos em predictions: [ 0  2  3  4  5  6  7  8  9 11 13 14 15 16 17 19 23 25 26 28 29]
+Tipo de y_test: <class 'numpy.ndarray'>  - Shape: (19493,)
+Tipo de predictions: <class 'numpy.ndarray'>  - Shape: (19493,)
+2026-11-19T11:44:27.598030: [12, np.float64(0.9844901588603949), np.float64(0.9844901588604439), np.float64(0.7673523829066451)]
+Valores únicos em y_test: [0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27
+ 28 29]
+Valores únicos em predictions: [ 0  2  3  4  5  6  7  8  9 11 13 14 15 16 17 19 23 25 26 28 29]
+Tipo de y_test: <class 'numpy.ndarray'>  - Shape: (19493,)
+Tipo de predictions: <class 'numpy.ndarray'>  - Shape: (19493,)
+2026-11-19T11:46:03.717874: [13, np.float64(0.9849758032797589), np.float64(0.984975803279808), np.float64(0.774637049197108)]
+Valores únicos em y_test: [0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27
+ 28 29]
+Valores únicos em predictions: [ 0  2  3  4  5  6  7  8  9 11 13 14 15 16 17 19 20 23 25 26 28 29]
+Tipo de y_test: <class 'numpy.ndarray'>  - Shape: (19493,)
+Tipo de predictions: <class 'numpy.ndarray'>  - Shape: (19493,)
+2026-11-19T11:47:31.568287: [14, np.float64(0.9854922279792238), np.float64(0.9854922279792728), np.float64(0.782383419689079)]
+Valores únicos em y_test: [0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27
+ 28 29]
+Valores únicos em predictions: [ 0  2  3  4  5  6  7  8  9 11 13 14 15 16 17 19 23 25 26 28 29]
+Tipo de y_test: <class 'numpy.ndarray'>  - Shape: (19493,)
+Tipo de predictions: <class 'numpy.ndarray'>  - Shape: (19493,)
+2026-11-19T11:48:55.968182: [15, np.float64(0.98452777920274), np.float64(0.984527779202789), np.float64(0.7679166880418218)]
+Valores únicos em y_test: [0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27
+ 28 29]
+Valores únicos em predictions: [ 0  2  3  4  5  6  7  8  9 11 13 14 15 16 17 19 23 25 26 28 29]
+Tipo de y_test: <class 'numpy.ndarray'>  - Shape: (19493,)
+Tipo de predictions: <class 'numpy.ndarray'>  - Shape: (19493,)
+2026-11-19T11:50:20.717481: [16, np.float64(0.9853280664853543), np.float64(0.9853280664854033), np.float64(0.7799209972810353)]
+Valores únicos em y_test: [0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27
+ 28 29]
+Valores únicos em predictions: [ 0  2  3  4  5  6  7  8  9 11 13 14 15 16 17 19 23 25 26 28 29]
+Tipo de y_test: <class 'numpy.ndarray'>  - Shape: (19493,)
+Tipo de predictions: <class 'numpy.ndarray'>  - Shape: (19493,)
+2026-11-19T11:51:44.984577: [17, np.float64(0.9845585594828405), np.float64(0.9845585594828895), np.float64(0.7683783922433299)]
+Valores únicos em y_test: [0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27
+ 28 29]
+Valores únicos em predictions: [ 0  2  3  4  5  6  7  8  9 11 13 14 15 17 19 23 25 26 28 29]
+Tipo de y_test: <class 'numpy.ndarray'>  - Shape: (19493,)
+Tipo de predictions: <class 'numpy.ndarray'>  - Shape: (19493,)
+2026-11-19T11:53:09.774392: [18, np.float64(0.9847569212879327), np.float64(0.984756921287982), np.float64(0.7713538193197162)]
+Valores únicos em y_test: [0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27
+ 28 29]
+Valores únicos em predictions: [ 0  2  3  4  5  6  7  8  9 11 13 14 15 16 17 19 23 25 26 28 29]
+Tipo de y_test: <class 'numpy.ndarray'>  - Shape: (19493,)
+Tipo de predictions: <class 'numpy.ndarray'>  - Shape: (19493,)
+2026-11-19T11:54:34.514834: [19, np.float64(0.9842199764017344), np.float64(0.9842199764017835), np.float64(0.7632996460267397)]
+Valores únicos em y_test: [0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27
+ 28 29]
+Valores únicos em predictions: [ 0  2  3  4  5  6  7  8  9 11 13 14 15 16 17 19 23 25 26 28 29]
+Tipo de y_test: <class 'numpy.ndarray'>  - Shape: (19493,)
+Tipo de predictions: <class 'numpy.ndarray'>  - Shape: (19493,)
+2026-11-19T11:55:59.211104: [20, np.float64(0.985386207014433), np.float64(0.9853862070144821), np.float64(0.7807931052172175)]
+Valores únicos em y_test: [0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27
+ 28 29]
+Valores únicos em predictions: [ 0  2  3  4  5  6  7  8  9 11 13 14 15 16 17 19 23 25 26 28 29]
+Tipo de y_test: <class 'numpy.ndarray'>  - Shape: (19493,)
+Tipo de predictions: <class 'numpy.ndarray'>  - Shape: (19493,)
+2026-11-19T11:57:23.957958: [21, np.float64(0.9855879888506477), np.float64(0.9855879888506968), np.float64(0.7838198327604379)]
+Valores únicos em y_test: [0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27
+ 28 29]
+Valores únicos em predictions: [ 0  2  3  4  5  6  7  8  9 11 13 14 15 16 17 19 23 25 26 28 29]
+Tipo de y_test: <class 'numpy.ndarray'>  - Shape: (19493,)
+Tipo de predictions: <class 'numpy.ndarray'>  - Shape: (19493,)
+2026-11-19T11:58:57.876727: [22, np.float64(0.9858239709980854), np.float64(0.9858239709981343), np.float64(0.7873595649720009)]
+Valores únicos em y_test: [0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27
+ 28 29]
+Valores únicos em predictions: [ 0  2  3  4  5  6  7  8  9 11 13 14 15 16 17 19 23 25 26 28 29]
+Tipo de y_test: <class 'numpy.ndarray'>  - Shape: (19493,)
+Tipo de predictions: <class 'numpy.ndarray'>  - Shape: (19493,)
+2026-11-19T12:00:27.073155: [23, np.float64(0.985649549410849), np.float64(0.9856495494108979), np.float64(0.7847432411634543)]
+Valores únicos em y_test: [0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27
+ 28 29]
+Valores únicos em predictions: [ 0  2  3  4  5  6  7  8  9 11 13 14 15 16 17 19 23 25 26 28 29]
+Tipo de y_test: <class 'numpy.ndarray'>  - Shape: (19493,)
+Tipo de predictions: <class 'numpy.ndarray'>  - Shape: (19493,)
+2026-11-19T12:01:57.271442: [24, np.float64(0.9854409275123895), np.float64(0.9854409275124386), np.float64(0.7816139126865653)]
+Valores únicos em y_test: [0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27
+ 28 29]
+Valores únicos em predictions: [ 0  2  3  4  5  6  7  8  9 11 13 14 15 16 17 19 23 25 26 28 29]
+Tipo de y_test: <class 'numpy.ndarray'>  - Shape: (19493,)
+Tipo de predictions: <class 'numpy.ndarray'>  - Shape: (19493,)
+2026-11-19T12:03:35.892888: [25, np.float64(0.9852083653960745), np.float64(0.9852083653961233), np.float64(0.7781254809418366)]
+Valores únicos em y_test: [0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27
+ 28 29]
+Valores únicos em predictions: [ 0  2  3  4  5  6  7  8  9 11 13 14 15 16 17 19 23 25 26 28 29]
+Tipo de y_test: <class 'numpy.ndarray'>  - Shape: (19493,)
+Tipo de predictions: <class 'numpy.ndarray'>  - Shape: (19493,)
+2026-11-19T12:05:05.307342: [26, np.float64(0.9858376511225745), np.float64(0.9858376511226234), np.float64(0.7875647668393378)]
+Valores únicos em y_test: [0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27
+ 28 29]
+Valores únicos em predictions: [ 0  2  3  4  5  6  7  8  9 11 13 14 15 16 17 19 23 25 26 28 29]
+Tipo de y_test: <class 'numpy.ndarray'>  - Shape: (19493,)
+Tipo de predictions: <class 'numpy.ndarray'>  - Shape: (19493,)
+2026-11-19T12:06:41.108995: [27, np.float64(0.9854990680414684), np.float64(0.9854990680415174), np.float64(0.7824860206227475)]
+Valores únicos em y_test: [0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27
+ 28 29]
+Valores únicos em predictions: [ 0  2  3  4  5  6  7  8  9 11 13 14 15 16 17 19 23 25 26 28 29]
+Tipo de y_test: <class 'numpy.ndarray'>  - Shape: (19493,)
+Tipo de predictions: <class 'numpy.ndarray'>  - Shape: (19493,)
+2026-11-19T12:08:12.599169: [28, np.float64(0.98634039569755), np.float64(0.9863403956975991), np.float64(0.7951059354639719)]
+Valores únicos em y_test: [0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27
+ 28 29]
+Valores únicos em predictions: [ 0  2  3  4  5  6  7  8  9 11 13 14 15 16 17 19 23 25 26 28 29]
+Tipo de y_test: <class 'numpy.ndarray'>  - Shape: (19493,)
+Tipo de predictions: <class 'numpy.ndarray'>  - Shape: (19493,)
+2026-11-19T12:09:46.291576: [29, np.float64(0.9862617349817377), np.float64(0.9862617349817866), np.float64(0.7939260247267843)]
+Valores únicos em y_test: [0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27
+ 28 29]
+Valores únicos em predictions: [ 0  2  3  4  5  6  7  8  9 11 13 14 15 17 19 20 23 25 26 28 29]
+Tipo de y_test: <class 'numpy.ndarray'>  - Shape: (19493,)
+Tipo de predictions: <class 'numpy.ndarray'>  - Shape: (19493,)
+2026-11-19T12:11:15.527975: [30, np.float64(0.9859607722429767), np.float64(0.9859607722430257), np.float64(0.7894115836453707)]
+Valores únicos em y_test: [0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27
+ 28 29]
+Valores únicos em predictions: [ 0  2  3  4  5  6  7  8  9 11 13 14 15 16 17 19 23 25 26 28 29]
+Tipo de y_test: <class 'numpy.ndarray'>  - Shape: (19493,)
+Tipo de predictions: <class 'numpy.ndarray'>  - Shape: (19493,)
+2026-11-19T12:12:47.608622: [31, np.float64(0.9857931907179847), np.float64(0.9857931907180337), np.float64(0.7868978607704926)]
+Valores únicos em y_test: [0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27
+ 28 29]
+Valores únicos em predictions: [ 0  2  3  4  5  6  7  8  9 11 13 14 15 16 17 19 23 25 26 28 29]
+Tipo de y_test: <class 'numpy.ndarray'>  - Shape: (19493,)
+Tipo de predictions: <class 'numpy.ndarray'>  - Shape: (19493,)
+2026-11-19T12:14:15.740205: [32, np.float64(0.9868089399613029), np.float64(0.9868089399613519), np.float64(0.8021340994202636)]
+Valores únicos em y_test: [0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27
+ 28 29]
+Valores únicos em predictions: [ 0  2  3  4  5  6  7  8  9 11 13 14 15 16 17 19 23 25 26 28 29]
+Tipo de y_test: <class 'numpy.ndarray'>  - Shape: (19493,)
+Tipo de predictions: <class 'numpy.ndarray'>  - Shape: (19493,)
+2026-11-19T12:15:42.868858: [33, np.float64(0.9853964671077999), np.float64(0.9853964671078489), np.float64(0.7809470066177201)]
+Valores únicos em y_test: [0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27
+ 28 29]
+Valores únicos em predictions: [ 0  2  3  4  5  6  7  8  9 11 13 14 15 16 17 19 20 23 25 26 28 29]
+Tipo de y_test: <class 'numpy.ndarray'>  - Shape: (19493,)
+Tipo de predictions: <class 'numpy.ndarray'>  - Shape: (19493,)
+2026-11-19T12:17:12.516795: [34, np.float64(0.9865661177516205), np.float64(0.9865661177516698), np.float64(0.7984917662750322)]
+Valores únicos em y_test: [0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27
+ 28 29]
+Valores únicos em predictions: [ 0  2  3  4  5  6  7  8  9 11 13 14 15 16 17 19 23 25 26 28 29]
+Tipo de y_test: <class 'numpy.ndarray'>  - Shape: (19493,)
+Tipo de predictions: <class 'numpy.ndarray'>  - Shape: (19493,)
+2026-11-19T12:18:42.749485: [35, np.float64(0.9863643359154058), np.float64(0.986364335915455), np.float64(0.7954650387318116)]
+Valores únicos em y_test: [0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27
+ 28 29]
+Valores únicos em predictions: [ 0  2  3  4  5  6  7  8  9 11 13 14 15 16 17 19 23 25 26 28 29]
+Tipo de y_test: <class 'numpy.ndarray'>  - Shape: (19493,)
+Tipo de predictions: <class 'numpy.ndarray'>  - Shape: (19493,)
+2026-11-19T12:20:14.898406: [36, np.float64(0.9852357256450526), np.float64(0.9852357256451016), np.float64(0.7785358846765106)]
+Valores únicos em y_test: [0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27
+ 28 29]
+Valores únicos em predictions: [ 0  2  3  4  5  6  7  8  9 11 13 14 15 16 17 19 23 25 26 28 29]
+Tipo de y_test: <class 'numpy.ndarray'>  - Shape: (19493,)
+Tipo de predictions: <class 'numpy.ndarray'>  - Shape: (19493,)
+2026-11-19T12:21:39.731339: [37, np.float64(0.9863814360710174), np.float64(0.9863814360710664), np.float64(0.7957215410659828)]
+Valores únicos em y_test: [0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27
+ 28 29]
+Valores únicos em predictions: [ 0  2  3  4  5  6  7  8  9 11 13 14 15 17 19 23 25 26 28 29]
+Tipo de y_test: <class 'numpy.ndarray'>  - Shape: (19493,)
+Tipo de predictions: <class 'numpy.ndarray'>  - Shape: (19493,)
+2026-11-19T12:23:04.068440: [38, np.float64(0.9855469484771804), np.float64(0.9855469484772293), np.float64(0.783204227158427)]
+Valores únicos em y_test: [0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27
+ 28 29]
+Valores únicos em predictions: [ 0  2  3  4  5  6  7  8  9 11 13 14 15 16 17 19 23 25 26 28 29]
+Tipo de y_test: <class 'numpy.ndarray'>  - Shape: (19493,)
+Tipo de predictions: <class 'numpy.ndarray'>  - Shape: (19493,)
+2026-11-19T12:24:29.964550: [39, np.float64(0.9859641922740988), np.float64(0.9859641922741479), np.float64(0.7894628841122049)]
+Valores únicos em y_test: [0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27
+ 28 29]
+Valores únicos em predictions: [ 0  2  3  4  5  6  7  8  9 11 13 14 15 16 17 19 23 25 26 28 29]
+Tipo de y_test: <class 'numpy.ndarray'>  - Shape: (19493,)
+Tipo de predictions: <class 'numpy.ndarray'>  - Shape: (19493,)
+2026-11-19T12:25:59.695444: [40, np.float64(0.9862514748883707), np.float64(0.9862514748884197), np.float64(0.7937721233262816)]
+Valores únicos em y_test: [0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27
+ 28 29]
+Valores únicos em predictions: [ 0  2  3  4  5  6  7  8  9 11 13 14 15 16 17 19 23 25 26 28 29]
+Tipo de y_test: <class 'numpy.ndarray'>  - Shape: (19493,)
+Tipo de predictions: <class 'numpy.ndarray'>  - Shape: (19493,)
+2026-11-19T12:27:27.995103: [41, np.float64(0.9855024880725904), np.float64(0.9855024880726397), np.float64(0.7825373210895817)]
+Valores únicos em y_test: [0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27
+ 28 29]
+Valores únicos em predictions: [ 0  2  3  4  5  6  7  8  9 11 13 14 15 16 17 19 23 25 26 28 29]
+Tipo de y_test: <class 'numpy.ndarray'>  - Shape: (19493,)
+Tipo de predictions: <class 'numpy.ndarray'>  - Shape: (19493,)
+2026-11-19T12:28:55.950910: [42, np.float64(0.9859334119939983), np.float64(0.9859334119940474), np.float64(0.7890011799106967)]
+Valores únicos em y_test: [0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27
+ 28 29]
+Valores únicos em predictions: [ 0  2  3  4  5  6  7  8  9 11 13 14 15 16 17 19 23 25 26 28 29]
+Tipo de y_test: <class 'numpy.ndarray'>  - Shape: (19493,)
+Tipo de predictions: <class 'numpy.ndarray'>  - Shape: (19493,)
+2026-11-19T12:30:28.407396: [43, np.float64(0.986897860770482), np.float64(0.9868978607705312), np.float64(0.8034679115579539)]
+Valores únicos em y_test: [0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27
+ 28 29]
+Valores únicos em predictions: [ 0  2  3  4  5  6  7  8  9 11 13 14 15 16 17 19 23 25 26 28 29]
+Tipo de y_test: <class 'numpy.ndarray'>  - Shape: (19493,)
+Tipo de predictions: <class 'numpy.ndarray'>  - Shape: (19493,)
+2026-11-19T12:31:55.794873: [44, np.float64(0.9864532567245855), np.float64(0.9864532567246345), np.float64(0.796798850869502)]
+Valores únicos em y_test: [0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27
+ 28 29]
+Valores únicos em predictions: [ 0  2  3  4  5  6  7  8  9 11 13 14 15 16 17 19 23 25 26 28 29]
+Tipo de y_test: <class 'numpy.ndarray'>  - Shape: (19493,)
+Tipo de predictions: <class 'numpy.ndarray'>  - Shape: (19493,)
+2026-11-19T12:33:24.144766: [45, np.float64(0.9868602404281372), np.float64(0.9868602404281861), np.float64(0.8029036064227772)]
+Valores únicos em y_test: [0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27
+ 28 29]
+Valores únicos em predictions: [ 0  2  3  4  5  6  7  8  9 11 13 14 15 16 17 19 23 25 26 28 29]
+Tipo de y_test: <class 'numpy.ndarray'>  - Shape: (19493,)
+Tipo de predictions: <class 'numpy.ndarray'>  - Shape: (19493,)
+2026-11-19T12:34:53.768721: [46, np.float64(0.9865353374715202), np.float64(0.9865353374715692), np.float64(0.7980300620735239)]
+Valores únicos em y_test: [0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27
+ 28 29]
+Valores únicos em predictions: [ 0  2  3  4  5  6  7  8  9 11 13 14 15 16 17 19 23 25 26 28 29]
+Tipo de y_test: <class 'numpy.ndarray'>  - Shape: (19493,)
+Tipo de predictions: <class 'numpy.ndarray'>  - Shape: (19493,)
+2026-11-19T12:36:20.886870: [47, np.float64(0.9870141418286398), np.float64(0.9870141418286889), np.float64(0.8052121274303183)]
+Valores únicos em y_test: [0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27
+ 28 29]
+Valores únicos em predictions: [ 0  2  3  4  5  6  7  8  9 11 13 14 15 16 17 19 23 25 26 28 29]
+Tipo de y_test: <class 'numpy.ndarray'>  - Shape: (19493,)
+Tipo de predictions: <class 'numpy.ndarray'>  - Shape: (19493,)
+2026-11-19T12:37:45.444030: [48, np.float64(0.9858821115271642), np.float64(0.9858821115272132), np.float64(0.788231672908183)]
+Valores únicos em y_test: [0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27
+ 28 29]
+Valores únicos em predictions: [ 0  2  3  4  5  6  7  8  9 11 13 14 15 16 17 19 23 25 26 28 29]
+Tipo de y_test: <class 'numpy.ndarray'>  - Shape: (19493,)
+Tipo de predictions: <class 'numpy.ndarray'>  - Shape: (19493,)
+2026-11-19T12:39:11.120634: [49, np.float64(0.9867815797123244), np.float64(0.9867815797123736), np.float64(0.8017236956855895)]
+Valores únicos em y_test: [0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27
+ 28 29]
+Valores únicos em predictions: [ 0  2  3  4  5  6  7  8  9 11 13 14 15 16 17 19 23 25 26 28 29]
+Tipo de y_test: <class 'numpy.ndarray'>  - Shape: (19493,)
+Tipo de predictions: <class 'numpy.ndarray'>  - Shape: (19493,)
+2026-11-19T12:40:36.383001: [50, np.float64(0.9865900579694766), np.float64(0.9865900579695257), np.float64(0.7988508695428719)]
+Valores únicos em y_test: [0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27
+ 28 29]
+Valores únicos em predictions: [ 0  2  3  4  5  6  7  8  9 11 13 14 15 16 17 19 23 25 26 28 29]
+Tipo de y_test: <class 'numpy.ndarray'>  - Shape: (19493,)
+Tipo de predictions: <class 'numpy.ndarray'>  - Shape: (19493,)
+2026-11-19T12:42:01.678593: [51, np.float64(0.9869628413618056), np.float64(0.9869628413618546), np.float64(0.8044426204278046)]
+Valores únicos em y_test: [0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27
+ 28 29]
+Valores únicos em predictions: [ 0  2  3  4  5  6  7  8  9 11 13 14 15 16 17 19 23 25 26 28 29]
+Tipo de y_test: <class 'numpy.ndarray'>  - Shape: (19493,)
+Tipo de predictions: <class 'numpy.ndarray'>  - Shape: (19493,)
+2026-11-19T12:43:26.099064: [52, np.float64(0.9862617349817376), np.float64(0.9862617349817866), np.float64(0.7939260247267843)]
+Valores únicos em y_test: [0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27
+ 28 29]
+Valores únicos em predictions: [ 0  2  3  4  5  6  7  8  9 11 13 14 15 16 17 19 23 25 26 28 29]
+Tipo de y_test: <class 'numpy.ndarray'>  - Shape: (19493,)
+Tipo de predictions: <class 'numpy.ndarray'>  - Shape: (19493,)
+2026-11-19T12:44:53.975235: [53, np.float64(0.9869560012995608), np.float64(0.98695600129961), np.float64(0.8043400194941361)]
+Valores únicos em y_test: [0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27
+ 28 29]
+Valores únicos em predictions: [ 0  2  3  4  5  6  7  8  9 11 13 14 15 16 17 19 23 25 26 28 29]
+Tipo de y_test: <class 'numpy.ndarray'>  - Shape: (19493,)
+Tipo de predictions: <class 'numpy.ndarray'>  - Shape: (19493,)
+2026-11-19T12:46:19.625678: [54, np.float64(0.9873595649719904), np.float64(0.9873595649720395), np.float64(0.8103934745805771)]
+Valores únicos em y_test: [0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27
+ 28 29]
+Valores únicos em predictions: [ 0  2  3  4  5  6  7  8  9 11 13 14 15 16 17 19 23 25 26 28 29]
+Tipo de y_test: <class 'numpy.ndarray'>  - Shape: (19493,)
+Tipo de predictions: <class 'numpy.ndarray'>  - Shape: (19493,)
+2026-11-19T12:47:47.141411: [55, np.float64(0.986559277689376), np.float64(0.9865592776894252), np.float64(0.7983891653413636)]
+Valores únicos em y_test: [0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27
+ 28 29]
+Valores únicos em predictions: [ 0  2  3  4  5  6  7  8  9 11 13 14 15 16 17 19 23 25 26 28 29]
+Tipo de y_test: <class 'numpy.ndarray'>  - Shape: (19493,)
+Tipo de predictions: <class 'numpy.ndarray'>  - Shape: (19493,)
+2026-11-19T12:49:14.526967: [56, np.float64(0.9864908770669304), np.float64(0.9864908770669796), np.float64(0.7973631560046788)]
+Valores únicos em y_test: [0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27
+ 28 29]
+Valores únicos em predictions: [ 0  2  3  4  5  6  7  8  9 11 13 14 15 16 17 19 23 25 26 28 29]
+Tipo de y_test: <class 'numpy.ndarray'>  - Shape: (19493,)
+Tipo de predictions: <class 'numpy.ndarray'>  - Shape: (19493,)
+2026-11-19T12:50:42.496607: [57, np.float64(0.9872603840694442), np.float64(0.9872603840694932), np.float64(0.808905761042384)]
+Valores únicos em y_test: [0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27
+ 28 29]
+Valores únicos em predictions: [ 0  2  3  4  5  6  7  8  9 11 13 14 15 16 17 19 23 25 26 28 29]
+Tipo de y_test: <class 'numpy.ndarray'>  - Shape: (19493,)
+Tipo de predictions: <class 'numpy.ndarray'>  - Shape: (19493,)
+2026-11-19T12:52:08.126429: [58, np.float64(0.9869320610817051), np.float64(0.9869320610817541), np.float64(0.8039809162262964)]
+Valores únicos em y_test: [0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27
+ 28 29]
+Valores únicos em predictions: [ 0  2  3  4  5  6  7  8  9 11 13 14 15 16 17 19 23 25 26 28 29]
+Tipo de y_test: <class 'numpy.ndarray'>  - Shape: (19493,)
+Tipo de predictions: <class 'numpy.ndarray'>  - Shape: (19493,)
+2026-11-19T12:53:38.595693: [59, np.float64(0.9865319174403981), np.float64(0.986531917440447), np.float64(0.7979787616066897)]
+Valores únicos em y_test: [0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27
+ 28 29]
+Valores únicos em predictions: [ 0  2  3  4  5  6  7  8  9 11 13 14 15 16 17 19 23 25 26 28 29]
+Tipo de y_test: <class 'numpy.ndarray'>  - Shape: (19493,)
+Tipo de predictions: <class 'numpy.ndarray'>  - Shape: (19493,)
+2026-11-19T12:55:13.927325: [60, np.float64(0.9871441030112866), np.float64(0.9871441030113356), np.float64(0.8071615451700196)]
+Valores únicos em y_test: [0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27
+ 28 29]
+Valores únicos em predictions: [ 0  2  3  4  5  6  7  8  9 11 13 14 15 16 17 19 23 25 26 28 29]
+Tipo de y_test: <class 'numpy.ndarray'>  - Shape: (19493,)
+Tipo de predictions: <class 'numpy.ndarray'>  - Shape: (19493,)
+2026-11-19T12:56:54.416444: [61, np.float64(0.987256964038322), np.float64(0.9872569640383709), np.float64(0.8088544605755498)]
+Valores únicos em y_test: [0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27
+ 28 29]
+Valores únicos em predictions: [ 0  2  3  4  5  6  7  8  9 11 13 14 15 16 17 19 23 25 26 28 29]
+Tipo de y_test: <class 'numpy.ndarray'>  - Shape: (19493,)
+Tipo de predictions: <class 'numpy.ndarray'>  - Shape: (19493,)
+2026-11-19T12:58:33.844844: [62, np.float64(0.9864053762888734), np.float64(0.9864053762889224), np.float64(0.7960806443338225)]
+Valores únicos em y_test: [0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27
+ 28 29]
+Valores únicos em predictions: [ 0  2  3  4  5  6  7  8  9 11 13 14 15 16 17 19 23 25 26 28 29]
+Tipo de y_test: <class 'numpy.ndarray'>  - Shape: (19493,)
+Tipo de predictions: <class 'numpy.ndarray'>  - Shape: (19493,)
+2026-11-19T13:00:13.876176: [63, np.float64(0.987270644162811), np.float64(0.9872706441628601), np.float64(0.8090596624428867)]
+Valores únicos em y_test: [0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27
+ 28 29]
+Valores únicos em predictions: [ 0  2  3  4  5  6  7  8  9 11 13 14 15 16 17 19 23 25 26 28 29]
+Tipo de y_test: <class 'numpy.ndarray'>  - Shape: (19493,)
+Tipo de predictions: <class 'numpy.ndarray'>  - Shape: (19493,)
+2026-11-19T13:01:50.944147: [64, np.float64(0.9868055199301805), np.float64(0.9868055199302296), np.float64(0.8020827989534293)]
+Valores únicos em y_test: [0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27
+ 28 29]
+Valores únicos em predictions: [ 0  2  3  4  5  6  7  8  9 11 13 14 15 16 17 19 23 25 26 28 29]
+Tipo de y_test: <class 'numpy.ndarray'>  - Shape: (19493,)
+Tipo de predictions: <class 'numpy.ndarray'>  - Shape: (19493,)
+2026-11-19T13:03:27.923688: [65, np.float64(0.9872877443184225), np.float64(0.9872877443184715), np.float64(0.8093161647770579)]
+Valores únicos em y_test: [0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27
+ 28 29]
+Valores únicos em predictions: [ 0  2  3  4  5  6  7  8  9 11 13 14 15 16 17 19 23 25 26 28 29]
+Tipo de y_test: <class 'numpy.ndarray'>  - Shape: (19493,)
+Tipo de predictions: <class 'numpy.ndarray'>  - Shape: (19493,)
+2026-11-19T13:05:04.656037: [66, np.float64(0.9870551822021072), np.float64(0.9870551822021563), np.float64(0.8058277330323292)]
+Valores únicos em y_test: [0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27
+ 28 29]
+Valores únicos em predictions: [ 0  2  3  4  5  6  7  8  9 11 13 14 15 16 17 19 23 25 26 28 29]
+Tipo de y_test: <class 'numpy.ndarray'>  - Shape: (19493,)
+Tipo de predictions: <class 'numpy.ndarray'>  - Shape: (19493,)
+2026-11-19T13:06:42.152868: [67, np.float64(0.9876263273995285), np.float64(0.9876263273995776), np.float64(0.8143949109936482)]
+Valores únicos em y_test: [0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27
+ 28 29]
+Valores únicos em predictions: [ 0  2  3  4  5  6  7  8  9 11 13 14 15 16 17 19 23 25 26 28 29]
+Tipo de y_test: <class 'numpy.ndarray'>  - Shape: (19493,)
+Tipo de predictions: <class 'numpy.ndarray'>  - Shape: (19493,)
+2026-11-19T13:08:20.181864: [68, np.float64(0.987198823509243), np.float64(0.9871988235092921), np.float64(0.8079823526393676)]
+Valores únicos em y_test: [0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27
+ 28 29]
+Valores únicos em predictions: [ 0  2  3  4  5  6  7  8  9 11 13 14 15 16 17 19 23 25 26 28 29]
+Tipo de y_test: <class 'numpy.ndarray'>  - Shape: (19493,)
+Tipo de predictions: <class 'numpy.ndarray'>  - Shape: (19493,)
+2026-11-19T13:09:57.314090: [69, np.float64(0.9872672241316887), np.float64(0.9872672241317378), np.float64(0.8090083619760524)]
+Valores únicos em y_test: [0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27
+ 28 29]
+Valores únicos em predictions: [ 0  2  3  4  5  6  7  8  9 11 13 14 15 16 17 19 23 25 26 28 29]
+Tipo de y_test: <class 'numpy.ndarray'>  - Shape: (19493,)
+Tipo de predictions: <class 'numpy.ndarray'>  - Shape: (19493,)
+2026-11-19T13:11:26.179479: [70, np.float64(0.9869252210194603), np.float64(0.9869252210195095), np.float64(0.8038783152926279)]
+Valores únicos em y_test: [0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27
+ 28 29]
+Valores únicos em predictions: [ 0  2  3  4  5  6  7  8  9 11 13 14 15 16 17 19 23 25 26 28 29]
+Tipo de y_test: <class 'numpy.ndarray'>  - Shape: (19493,)
+Tipo de predictions: <class 'numpy.ndarray'>  - Shape: (19493,)
+2026-11-19T13:12:55.633123: [71, np.float64(0.9869525812684388), np.float64(0.9869525812684877), np.float64(0.8042887190273019)]
+Valores únicos em y_test: [0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27
+ 28 29]
+Valores únicos em predictions: [ 0  2  3  4  5  6  7  8  9 11 13 14 15 16 17 19 23 25 26 28 29]
+Tipo de y_test: <class 'numpy.ndarray'>  - Shape: (19493,)
+Tipo de predictions: <class 'numpy.ndarray'>  - Shape: (19493,)
+2026-11-19T13:14:23.796924: [72, np.float64(0.9866618786230447), np.float64(0.9866618786230937), np.float64(0.799928179346391)]
+Valores únicos em y_test: [0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27
+ 28 29]
+Valores únicos em predictions: [ 0  2  3  4  5  6  7  8  9 11 13 14 15 16 17 19 23 25 26 28 29]
+Tipo de y_test: <class 'numpy.ndarray'>  - Shape: (19493,)
+Tipo de predictions: <class 'numpy.ndarray'>  - Shape: (19493,)
+2026-11-19T13:15:53.864118: [73, np.float64(0.9868910207082375), np.float64(0.9868910207082867), np.float64(0.8033653106242854)]
+Valores únicos em y_test: [0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27
+ 28 29]
+Valores únicos em predictions: [ 0  2  3  4  5  6  7  8  9 11 13 14 15 16 17 19 23 25 26 28 29]
+Tipo de y_test: <class 'numpy.ndarray'>  - Shape: (19493,)
+Tipo de predictions: <class 'numpy.ndarray'>  - Shape: (19493,)
+2026-11-19T13:17:22.695028: [74, np.float64(0.9870415020776181), np.float64(0.9870415020776672), np.float64(0.8056225311649923)]
+Valores únicos em y_test: [0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27
+ 28 29]
+Valores únicos em predictions: [ 0  2  3  4  5  6  7  8  9 11 13 14 15 16 17 19 23 25 26 28 29]
+Tipo de y_test: <class 'numpy.ndarray'>  - Shape: (19493,)
+Tipo de predictions: <class 'numpy.ndarray'>  - Shape: (19493,)
+2026-11-19T13:18:52.237494: [75, np.float64(0.9870107217975176), np.float64(0.9870107217975665), np.float64(0.805160826963484)]
+Valores únicos em y_test: [0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27
+ 28 29]
+Valores únicos em predictions: [ 0  2  3  4  5  6  7  8  9 11 13 14 15 16 17 19 23 25 26 28 29]
+Tipo de y_test: <class 'numpy.ndarray'>  - Shape: (19493,)
+Tipo de predictions: <class 'numpy.ndarray'>  - Shape: (19493,)
+2026-11-19T13:20:20.308997: [76, np.float64(0.9868876006771153), np.float64(0.9868876006771644), np.float64(0.8033140101574512)]
+Valores únicos em y_test: [0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27
+ 28 29]
+Valores únicos em predictions: [ 0  2  3  4  5  6  7  8  9 11 13 14 15 16 17 19 23 25 26 28 29]
+Tipo de y_test: <class 'numpy.ndarray'>  - Shape: (19493,)
+Tipo de predictions: <class 'numpy.ndarray'>  - Shape: (19493,)
+2026-11-19T13:21:49.099553: [77, np.float64(0.9872227637270988), np.float64(0.9872227637271481), np.float64(0.8083414559072073)]
+Valores únicos em y_test: [0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27
+ 28 29]
+Valores únicos em predictions: [ 0  2  3  4  5  6  7  8  9 11 13 14 15 16 17 19 23 25 26 28 29]
+Tipo de y_test: <class 'numpy.ndarray'>  - Shape: (19493,)
+Tipo de predictions: <class 'numpy.ndarray'>  - Shape: (19493,)
+2026-11-19T13:23:17.380915: [78, np.float64(0.9871543631046534), np.float64(0.9871543631047025), np.float64(0.8073154465705223)]
+Valores únicos em y_test: [0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27
+ 28 29]
+Valores únicos em predictions: [ 0  2  3  4  5  6  7  8  9 11 13 14 15 16 17 19 23 25 26 28 29]
+Tipo de y_test: <class 'numpy.ndarray'>  - Shape: (19493,)
+Tipo de predictions: <class 'numpy.ndarray'>  - Shape: (19493,)
+2026-11-19T13:24:46.491755: [79, np.float64(0.9874142854699468), np.float64(0.987414285469996), np.float64(0.8112142820499251)]
+Valores únicos em y_test: [0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27
+ 28 29]
+Valores únicos em predictions: [ 0  2  3  4  5  6  7  8  9 11 13 14 15 16 17 19 23 25 26 28 29]
+Tipo de y_test: <class 'numpy.ndarray'>  - Shape: (19493,)
+Tipo de predictions: <class 'numpy.ndarray'>  - Shape: (19493,)
+2026-11-19T13:26:15.488539: [80, np.float64(0.9874690059679033), np.float64(0.9874690059679525), np.float64(0.812035089519273)]
+Valores únicos em y_test: [0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27
+ 28 29]
+Valores únicos em predictions: [ 0  2  3  4  5  6  7  8  9 11 13 14 15 16 17 19 23 25 26 28 29]
+Tipo de y_test: <class 'numpy.ndarray'>  - Shape: (19493,)
+Tipo de predictions: <class 'numpy.ndarray'>  - Shape: (19493,)
+2026-11-19T13:27:44.653956: [81, np.float64(0.9874826860923924), np.float64(0.9874826860924417), np.float64(0.8122402913866099)]
+Valores únicos em y_test: [0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27
+ 28 29]
+Valores únicos em predictions: [ 0  2  3  4  5  6  7  8  9 11 13 14 15 16 17 19 23 25 26 28 29]
+Tipo de y_test: <class 'numpy.ndarray'>  - Shape: (19493,)
+Tipo de predictions: <class 'numpy.ndarray'>  - Shape: (19493,)
+2026-11-19T13:29:17.601140: [82, np.float64(0.9869628413618056), np.float64(0.9869628413618546), np.float64(0.8044426204278046)]
+Valores únicos em y_test: [0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27
+ 28 29]
+Valores únicos em predictions: [ 0  2  3  4  5  6  7  8  9 11 13 14 15 16 17 19 23 25 26 28 29]
+Tipo de y_test: <class 'numpy.ndarray'>  - Shape: (19493,)
+Tipo de predictions: <class 'numpy.ndarray'>  - Shape: (19493,)
+2026-11-19T13:30:42.516616: [83, np.float64(0.9873698250653573), np.float64(0.9873698250654064), np.float64(0.8105473759810798)]
+Valores únicos em y_test: [0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27
+ 28 29]
+Valores únicos em predictions: [ 0  2  3  4  5  6  7  8  9 11 13 14 15 16 17 19 23 25 26 28 29]
+Tipo de y_test: <class 'numpy.ndarray'>  - Shape: (19493,)
+Tipo de predictions: <class 'numpy.ndarray'>  - Shape: (19493,)
+2026-11-19T13:32:06.091235: [84, np.float64(0.987065442295474), np.float64(0.9870654422955231), np.float64(0.805981634432832)]
+Valores únicos em y_test: [0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27
+ 28 29]
+Valores únicos em predictions: [ 0  2  3  4  5  6  7  8  9 11 13 14 15 16 17 19 23 25 26 28 29]
+Tipo de y_test: <class 'numpy.ndarray'>  - Shape: (19493,)
+Tipo de predictions: <class 'numpy.ndarray'>  - Shape: (19493,)
+2026-11-19T13:33:28.908750: [85, np.float64(0.9868499803347704), np.float64(0.9868499803348193), np.float64(0.8027497050222745)]
+Valores únicos em y_test: [0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27
+ 28 29]
+Valores únicos em predictions: [ 0  2  3  4  5  6  7  8  9 11 13 14 15 17 19 23 25 26 28 29]
+Tipo de y_test: <class 'numpy.ndarray'>  - Shape: (19493,)
+Tipo de predictions: <class 'numpy.ndarray'>  - Shape: (19493,)
+2026-11-19T13:34:51.646872: [86, np.float64(0.987041502077618), np.float64(0.9870415020776672), np.float64(0.8056225311649923)]
+Valores únicos em y_test: [0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27
+ 28 29]
+Valores únicos em predictions: [ 0  2  3  4  5  6  7  8  9 11 13 14 15 16 17 19 23 25 26 28 29]
+Tipo de y_test: <class 'numpy.ndarray'>  - Shape: (19493,)
+Tipo de predictions: <class 'numpy.ndarray'>  - Shape: (19493,)
+2026-11-19T13:36:14.376401: [87, np.float64(0.9872501239760773), np.float64(0.9872501239761264), np.float64(0.8087518596418812)]
+Valores únicos em y_test: [0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27
+ 28 29]
+Valores únicos em predictions: [ 0  2  3  4  5  6  7  8  9 11 13 14 15 16 17 19 23 25 26 28 29]
+Tipo de y_test: <class 'numpy.ndarray'>  - Shape: (19493,)
+Tipo de predictions: <class 'numpy.ndarray'>  - Shape: (19493,)
+2026-11-19T13:37:37.258933: [88, np.float64(0.9868294601480365), np.float64(0.9868294601480856), np.float64(0.802441902221269)]
+Valores únicos em y_test: [0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27
+ 28 29]
+Valores únicos em predictions: [ 0  2  3  4  5  6  7  8  9 11 13 14 15 16 17 19 23 25 26 28 29]
+Tipo de y_test: <class 'numpy.ndarray'>  - Shape: (19493,)
+Tipo de predictions: <class 'numpy.ndarray'>  - Shape: (19493,)
+2026-11-19T13:39:00.232297: [89, np.float64(0.9869765214862947), np.float64(0.9869765214863437), np.float64(0.8046478222951415)]
+Valores únicos em y_test: [0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27
+ 28 29]
+Valores únicos em predictions: [ 0  2  3  4  5  6  7  8  9 11 13 14 15 16 17 19 23 25 26 28 29]
+Tipo de y_test: <class 'numpy.ndarray'>  - Shape: (19493,)
+Tipo de predictions: <class 'numpy.ndarray'>  - Shape: (19493,)
+2026-11-19T13:40:23.412388: [90, np.float64(0.987886249764822), np.float64(0.987886249764871), np.float64(0.8182937464730509)]
+Valores únicos em y_test: [0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27
+ 28 29]
+Valores únicos em predictions: [ 0  2  3  4  5  6  7  8  9 11 13 14 15 16 17 19 23 25 26 28 29]
+Tipo de y_test: <class 'numpy.ndarray'>  - Shape: (19493,)
+Tipo de predictions: <class 'numpy.ndarray'>  - Shape: (19493,)
+2026-11-19T13:41:46.197478: [91, np.float64(0.9874963662168817), np.float64(0.9874963662169308), np.float64(0.8124454932539469)]
+Valores únicos em y_test: [0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27
+ 28 29]
+Valores únicos em predictions: [ 0  2  3  4  5  6  7  8  9 11 13 14 15 16 17 19 23 25 26 28 29]
+Tipo de y_test: <class 'numpy.ndarray'>  - Shape: (19493,)
+Tipo de predictions: <class 'numpy.ndarray'>  - Shape: (19493,)
+2026-11-19T13:43:09.044496: [92, np.float64(0.9870757023888407), np.float64(0.98707570238889), np.float64(0.8061355358333347)]
+Valores únicos em y_test: [0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27
+ 28 29]
+Valores únicos em predictions: [ 0  2  3  4  5  6  7  8  9 11 13 14 15 16 17 19 23 25 26 27 28 29]
+Tipo de y_test: <class 'numpy.ndarray'>  - Shape: (19493,)
+Tipo de predictions: <class 'numpy.ndarray'>  - Shape: (19493,)
+2026-11-19T13:44:31.990372: [93, np.float64(0.9867781596812022), np.float64(0.9867781596812514), np.float64(0.8016723952187553)]
+Valores únicos em y_test: [0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27
+ 28 29]
+Valores únicos em predictions: [ 0  2  3  4  5  6  7  8  9 11 13 14 15 16 17 19 23 25 26 28 29]
+Tipo de y_test: <class 'numpy.ndarray'>  - Shape: (19493,)
+Tipo de predictions: <class 'numpy.ndarray'>  - Shape: (19493,)
+2026-11-19T13:45:55.095566: [94, np.float64(0.9873151045674007), np.float64(0.9873151045674498), np.float64(0.8097265685117319)]
+Valores únicos em y_test: [0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27
+ 28 29]
+Valores únicos em predictions: [ 0  2  3  4  5  6  7  8  9 11 13 14 15 16 17 19 23 25 26 28 29]
+Tipo de y_test: <class 'numpy.ndarray'>  - Shape: (19493,)
+Tipo de predictions: <class 'numpy.ndarray'>  - Shape: (19493,)
+2026-11-19T13:47:17.897883: [95, np.float64(0.987127002855675), np.float64(0.9871270028557242), np.float64(0.8069050428358484)]
+Valores únicos em y_test: [0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27
+ 28 29]
+Valores únicos em predictions: [ 0  2  3  4  5  6  7  8  9 11 13 14 15 16 17 19 23 25 26 28 29]
+Tipo de y_test: <class 'numpy.ndarray'>  - Shape: (19493,)
+Tipo de predictions: <class 'numpy.ndarray'>  - Shape: (19493,)
+2026-11-19T13:48:40.779175: [96, np.float64(0.9878178491423764), np.float64(0.9878178491424254), np.float64(0.817267737136366)]
+Valores únicos em y_test: [0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27
+ 28 29]
+Valores únicos em predictions: [ 0  2  3  4  5  6  7  8  9 11 13 14 15 16 17 19 20 23 25 26 28 29]
+Tipo de y_test: <class 'numpy.ndarray'>  - Shape: (19493,)
+Tipo de predictions: <class 'numpy.ndarray'>  - Shape: (19493,)
+2026-11-19T13:50:04.200035: [97, np.float64(0.9864737769113191), np.float64(0.9864737769113682), np.float64(0.7971066536705075)]
+Valores únicos em y_test: [0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27
+ 28 29]
+Valores únicos em predictions: [ 0  2  3  4  5  6  7  8  9 11 13 14 15 16 17 19 23 25 26 28 29]
+Tipo de y_test: <class 'numpy.ndarray'>  - Shape: (19493,)
+Tipo de predictions: <class 'numpy.ndarray'>  - Shape: (19493,)
+2026-11-19T13:51:28.046902: [98, np.float64(0.98744848578117), np.float64(0.9874484857812188), np.float64(0.8117272867182674)]
+Valores únicos em y_test: [0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27
+ 28 29]
+Valores únicos em predictions: [ 0  2  3  4  5  6  7  8  9 11 13 14 15 16 17 19 23 25 26 28 29]
+Tipo de y_test: <class 'numpy.ndarray'>  - Shape: (19493,)
+Tipo de predictions: <class 'numpy.ndarray'>  - Shape: (19493,)
+2026-11-19T13:52:51.959988: [99, np.float64(0.9869594213306833), np.float64(0.9869594213307323), np.float64(0.8043913199609704)]
+Valores únicos em y_test: [0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27
+ 28 29]
+Valores únicos em predictions: [ 0  2  3  4  5  6  7  8  9 11 13 14 15 16 17 19 23 25 26 28 29]
+Tipo de y_test: <class 'numpy.ndarray'>  - Shape: (19493,)
+Tipo de predictions: <class 'numpy.ndarray'>  - Shape: (19493,)
+*******************************************************************************
+**                           CLASSIFICATION REPORT                           **
+*******************************************************************************
+Confusion Matrix (row = true, column = predicted):
+[[ 315    0    0   12    0   16    0   23   65   20    0    0    0    9
+     0    9    0   20    0    1    0    0    0    0    0    2    0    0
+     0    0]
+ [   0    0    2    0    6    0    0    7    6    4    0    0    0    1
+     0   10    0    0    0    2    0    0    0    3    0    1    0    0
+     2    0]
+ [   1    0  103    2   18    2    0   30   23    7    0    0    0    0
+     0   17    1    7    0    5    0    0    0    8    0    2    0    0
+     7    0]
+ [   2    0    4 1131    4   10    0   14   52   13    0    1    0    3
+     0    7    0   14    0    2    0    0    0    0    0   13    0    0
+     1    0]
+ [   0    0   24    1 1276    3    0   12   36    4    0    2    0    1
+     0   95    0    9    0   18    0    0    0    0    0   20    0    0
+    40    4]
+ [  11    0    0   12    3  420    0   17   84   35    0    0    0    5
+     0   11    0   31    0    1    0    0    0    2    0    6    0    0
+     1    0]
+ [   0    0    0    0    6    0  207    0    0    0    0    0    0    0
+     0    1    0    0    0    1    0    0    0    0    0    9    3    0
+     3   23]
+ [   2    0   16    6   14    7    0 1459   31   17    0    2    0   11
+     3    7    1   11    0    1    0    0    0   26    0   59    1    0
+    18    1]
+ [   8    0    7   29   11   30    0   26 4506   46    0    1    0    7
+     1   42    0   36    0    7    0    0    0    0    0   31    0    0
+     4    0]
+ [  14    0    6   14    2   23    0   21   99  311    0    0    0    6
+     0    4    0   45    0    4    0    0    0    0    0    4    0    0
+     2    0]
+ [   0    0    0    0    5    1    0    3    0    1    0    0    0    0
+     0    3    0    0    0    0    0    0    0    1    0    1    0    0
+    15    0]
+ [   0    0    2    4    4    0    0   12    4    0    0   81    0    1
+     0    8    0    1    0    1    0    0    0    3    0   98    0    0
+    11    1]
+ [   0    0    5    0    1    1    0    7    3    2    0    0    0    1
+     0    4    0    0    0    0    0    0    0    7    0    0    0    0
+     2    0]
+ [   0    0    0    4    0    0    0   30   13    6    0    0    0  347
+     1    4    0    4    0    0    0    0    0    1    0   12    0    0
+     2    1]
+ [   1    0    1    0    0    0    0   26    5    2    0    0    0    0
+   116    1    1    3    0    0    0    0    0    3    0    3    0    0
+     0    0]
+ [   3    0   12    7   38    4    1    2   30    4    0    2    0    2
+     0 1642    1   10    0   14    0    0    0    0    0   11    0    0
+    46    1]
+ [   0    0    9    1    0    1    0   30    5    4    0    0    0    1
+     1    0    7    5    0    0    0    0    0    6    0   31    0    0
+     0    0]
+ [   2    0    5   19    5    9    0    7   85   28    0    0    0    2
+     0   20    0  869    0    1    0    0    0    0    0    2    0    0
+     0    0]
+ [   0    0    0    0    1    0    0    0    4    0    0    0    0    0
+     0    3    0    0    0    0    0    0    0    0    0    0    0    0
+    14    0]
+ [   1    0    5    2   17    1    7    4   13    1    0    0    0    7
+     0   24    1    1    0   84    0    0    0    2    0    7    0    0
+    21    0]
+ [   1    0    5    0    2    0    0    5    4    1    0    0    0    0
+     0   24    0    3    0    1    0    0    0    1    0    1    0    0
+     1    0]
+ [   0    0    0    0    2    0    0    0    0    0    0    0    0    0
+     0    1    0    0    0    0    0    0    0    0    0    0    0    0
+    19    0]
+ [   0    0    5    2    5    1    0    0    2    3    0    0    0    1
+     0    5    0    1    0    7    0    0    0    1    0    3    0    0
+     1    0]
+ [   1    0    6    1    2    0    0  111    8    5    0    0    0   10
+     1    5    2    3    0    0    0    0    0  226    0   12    0    0
+     1    0]
+ [   0    0    1    1    3    1    0    5   14   20    0    0    0    0
+     0    1    0    1    0    1    0    0    0    0    0    1    0    0
+     2    0]
+ [   1    0    1    5   15    0    2   44   21    3    0    6    0    3
+     0   13    1    8    0    4    0    0    0    1    0 2292    0    0
+    17    2]
+ [   0    0    0    0    1    0    3    0    0    0    0    0    0    0
+     0    2    0    0    0    0    0    0    0    0    0    0  142    0
+     1    8]
+ [   0    0    3    0   21    0    0    2    8    2    0    0    0    0
+     0   37    0    1    0    0    0    0    0    0    0    0    0    0
+     4    0]
+ [   0    0    9    1   48    1    8    1   12    2    0    0    0    1
+     0   42    0    1    0   10    0    0    0    2    0   27    0    0
+   290    1]
+ [   0    0    0    0   10    0   31    0    0    0    0    0    0    0
+     0    2    0    1    0    3    0    0    0    0    0   23    2    0
+     8  127]]
+
+Statistics:
+Classes    Accuracy   Error      Precision  Recall     Specificity F1-score  
+R1              0.988      0.012      0.868      0.640      0.997      0.737
+CACTA           0.998      0.002      0.000      0.000      1.000      0.000
+HELITRON        0.987      0.013      0.446      0.442      0.993      0.444
+L1              0.987      0.013      0.902      0.890      0.993      0.896
+HAT             0.974      0.026      0.839      0.826      0.986      0.833
+I               0.983      0.017      0.791      0.657      0.994      0.718
+TRNA            0.995      0.005      0.799      0.818      0.997      0.809
+GYPSY           0.965      0.035      0.769      0.862      0.975      0.813
+CR1             0.953      0.047      0.878      0.940      0.957      0.908
+LINE            0.976      0.024      0.575      0.560      0.988      0.568
+KOLOBOK         0.998      0.002      0.000      0.000      1.000      0.000
+LTR             0.992      0.008      0.853      0.351      0.999      0.497
+ACADEM-1        0.998      0.002      0.000      0.000      1.000      0.000
+DIRS            0.992      0.008      0.828      0.816      0.996      0.822
+COPIA           0.997      0.003      0.943      0.716      1.000      0.814
+TC1MARINER      0.970      0.030      0.803      0.897      0.977      0.848
+LARD            0.995      0.005      0.467      0.069      1.000      0.121
+RTE             0.979      0.021      0.801      0.824      0.988      0.813
+MERLIN          0.999      0.001      0.000      0.000      1.000      0.000
+PIFHARBINGER      0.990      0.010      0.500      0.424      0.996      0.459
+MULE            0.997      0.003      0.000      0.000      1.000      0.000
+CRYPTON         0.999      0.001      0.000      0.000      1.000      0.000
+P               0.998      0.002      0.000      0.000      1.000      0.000
+BELPAO          0.988      0.012      0.771      0.574      0.996      0.658
+PLE             0.997      0.003      0.000      0.000      1.000      0.000
+ERV             0.973      0.027      0.858      0.940      0.978      0.897
+ALU             0.999      0.001      0.959      0.904      1.000      0.931
+PIGGYBAC        0.996      0.004      0.000      0.000      1.000      0.000
+TIR             0.979      0.021      0.544      0.636      0.987      0.586
+SINE            0.994      0.006      0.751      0.614      0.998      0.676
+
+Macro mean      0.988      0.012      0.532      0.480      0.993      0.504
+Micro mean      0.988      0.012      0.818      0.818      0.994      0.818
+Accuracy*       0.818
+
+
+
+Training time: 8877.904844522476
+Average test time: 11.494566461827496
+os: (Const): /job:localhost/replica:0/task:0/device:GPU:0
+Variable_5/Adam_1: (VarHandleOp): /job:localhost/replica:0/task:0/device:GPU:0
+Variable_6/Adam/Initializer/zeros/shape_as_tensor: (Const): /job:localhost/replica:0/task:0/device:GPU:0
+Variable_6/Adam/Initializer/zeros/Const: (Const): /job:localhost/replica:0/task:0/device:GPU:0
+Variable_6/Adam: (VarHandleOp): /job:localhost/replica:0/task:0/device:GPU:0
+Variable_6/Adam_1/Initializer/zeros/shape_as_tensor: (Const): /job:localhost/replica:0/task:0/device:GPU:0
+Variable_6/Adam_1/Initializer/zeros/Const: (Const): /job:localhost/replica:0/task:0/device:GPU:0
+Variable_6/Adam_1: (VarHandleOp): /job:localhost/replica:0/task:0/device:GPU:0
+Variable_7/Adam/Initializer/zeros/shape_as_tensor: (Const): /job:localhost/replica:0/task:0/device:GPU:0
+Variable_7/Adam/Initializer/zeros/Const: (Const): /job:localhost/replica:0/task:0/device:GPU:0
+Variable_7/Adam: (VarHandleOp): /job:localhost/replica:0/task:0/device:GPU:0
+Variable_7/Adam_1/Initializer/zeros/shape_as_tensor: (Const): /job:localhost/replica:0/task:0/device:GPU:0
+Variable_7/Adam_1/Initializer/zeros/Const: (Const): /job:localhost/replica:0/task:0/device:GPU:0
+Variable_7/Adam_1: (VarHandleOp): /job:localhost/replica:0/task:0/device:GPU:0
+Variable_8/Adam/Initializer/zeros/shape_as_tensor: (Const): /job:localhost/replica:0/task:0/device:GPU:0
+Variable_8/Adam/Initializer/zeros/Const: (Const): /job:localhost/replica:0/task:0/device:GPU:0
+Variable_8/Adam: (VarHandleOp): /job:localhost/replica:0/task:0/device:GPU:0
+Variable_8/Adam_1/Initializer/zeros/shape_as_tensor: (Const): /job:localhost/replica:0/task:0/device:GPU:0
+Variable_8/Adam_1/Initializer/zeros/Const: (Const): /job:localhost/replica:0/task:0/device:GPU:0
+Variable_8/Adam_1: (VarHandleOp): /job:localhost/replica:0/task:0/device:GPU:0
+Variable_9/Adam/Initializer/zeros: (Const): /job:localhost/replica:0/task:0/device:GPU:0
+Variable_9/Adam: (VarHandleOp): /job:localhost/replica:0/task:0/device:GPU:0
+Variable_9/Adam_1/Initializer/zeros: (Const): /job:localhost/replica:0/task:0/device:GPU:0
+Variable_9/Adam_1: (VarHandleOp): /job:localhost/replica:0/task:0/device:GPU:0
+Variable_10/Adam/Initializer/zeros/shape_as_tensor: (Const): /job:localhost/replica:0/task:0/device:GPU:0
+Variable_10/Adam/Initializer/zeros/Const: (Const): /job:localhost/replica:0/task:0/device:GPU:0
+Variable_10/Adam: (VarHandleOp): /job:localhost/replica:0/task:0/device:GPU:0
+Variable_10/Adam_1/Initializer/zeros/shape_as_tensor: (Const): /job:localhost/replica:0/task:0/device:GPU:0
+Variable_10/Adam_1/Initializer/zeros/Const: (Const): /job:localhost/replica:0/task:0/device:GPU:0
+Variable_10/Adam_1: (VarHandleOp): /job:localhost/replica:0/task:0/device:GPU:0
+Variable_11/Adam/Initializer/zeros: (Const): /job:localhost/replica:0/task:0/device:GPU:0
+Variable_11/Adam: (VarHandleOp): /job:localhost/replica:0/task:0/device:GPU:0
+Variable_11/Adam_1/Initializer/zeros: (Const): /job:localhost/replica:0/task:0/device:GPU:0
+Variable_11/Adam_1: (VarHandleOp): /job:localhost/replica:0/task:0/device:GPU:0
+Adam/learning_rate: (Const): /job:localhost/replica:0/task:0/device:GPU:0
+Adam/beta1: (Const): /job:localhost/replica:0/task:0/device:GPU:0
+Adam/beta2: (Const): /job:localhost/replica:0/task:0/device:GPU:0
+Adam/epsilon: (Const): /job:localhost/replica:0/task:0/device:GPU:0
+Adam/Const: (Const): /job:localhost/replica:0/task:0/device:CPU:0
+pre_x: (Placeholder): /job:localhost/replica:0/task:0/device:GPU:0
+pre_y: (Placeholder): /job:localhost/replica:0/task:0/device:GPU:0
+one_hot_x/on_value: (Const): /job:localhost/replica:0/task:0/device:GPU:0
+one_hot_x/off_value: (Const): /job:localhost/replica:0/task:0/device:GPU:0
+one_hot_x/depth: (Const): /job:localhost/replica:0/task:0/device:GPU:0
+one_hot_y/on_value: (Const): /job:localhost/replica:0/task:0/device:GPU:0
+one_hot_y/off_value: (Const): /job:localhost/replica:0/task:0/device:GPU:0
+one_hot_y/depth: (Const): /job:localhost/replica:0/task:0/device:GPU:0
